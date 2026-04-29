@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dlvkyeufla18g"]
+
+[ext_resource type="Script" uid="uid://dalm0irf2b8x7" path="res://Systems/Scripts/camera_manager.gd" id="1_gh65b"]
+
+[node name="CameraManager" type="Node"]
+script = ExtResource("1_gh65b")

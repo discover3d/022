@@ -1,0 +1,1 @@
+extends CharacterBody2D # "res://Entities/Scripts/Npcs/NpcBase/npc_base.gd"

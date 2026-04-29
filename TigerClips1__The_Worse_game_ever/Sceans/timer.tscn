@@ -1,0 +1,39 @@
+[gd_scene load_steps=6 format=3 uid="uid://cs5haxf5j8cty"]
+
+[ext_resource type="Script" path="res://SRC/timer.gd" id="1_f8f4a"]
+[ext_resource type="FontFile" uid="uid://dft6swqgtgbwm" path="res://ASSETS/Font/Hud_font/Anton-Regular.ttf" id="2_otnxq"]
+[ext_resource type="Script" path="res://addons/TIMER/addons/random_timer_plugin/random_timer.gd" id="3_amtvg"]
+[ext_resource type="AudioStream" uid="uid://ho6nq30gvbho" path="res://ASSETS/Audio/Soud_Efx/TIMER_TICK.mp3" id="4_u5pxr"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_2itis"]
+font = ExtResource("2_otnxq")
+font_size = 10
+
+[node name="Timer_Start" type="Node2D"]
+script = ExtResource("1_f8f4a")
+
+[node name="TImer_Count" type="Label" parent="."]
+unique_name_in_owner = true
+z_index = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "00:00"
+label_settings = SubResource("LabelSettings_2itis")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RandomTimer" type="Timer" parent="."]
+wait_time = 2.14718
+autostart = true
+script = ExtResource("3_amtvg")
+variance = 10.0
+randomize_on_timeout = false
+
+[node name="TIme TICK" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4_u5pxr")
+bus = &"Sound"
+
+[connection signal="timeout" from="RandomTimer" to="." method="_on_random_timer_timeout"]

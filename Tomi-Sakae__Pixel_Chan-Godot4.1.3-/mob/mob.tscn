@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://c8g5s1dwaqn0t"]
+
+[ext_resource type="Texture2D" uid="uid://cn04bysxe0seg" path="res://art/Black_Chan.png" id="1_2frva"]
+[ext_resource type="Script" path="res://mob/mob.gd" id="1_ky2hi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_24hl1"]
+
+[node name="Mob" type="RigidBody2D" groups=["mobs"]]
+collision_mask = 0
+gravity_scale = 0.0
+script = ExtResource("1_ky2hi")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_2frva")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_24hl1")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
+
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_visible_on_screen_notifier_2d_screen_exited"]

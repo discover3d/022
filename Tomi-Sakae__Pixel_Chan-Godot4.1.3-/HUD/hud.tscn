@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3 uid="uid://cven6hev8fmef"]
+
+[ext_resource type="Script" path="res://HUD/hud.gd" id="1_qqdl1"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_qqdl1")
+
+[node name="Diem" type="Label" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 26.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 24
+text = "100"
+
+[node name="Man" type="Label" parent="."]
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 24
+text = "Level 1"

@@ -1,0 +1,538 @@
+[gd_scene load_steps=24 format=3 uid="uid://cg48j48upwvrh"]
+
+[ext_resource type="Script" path="res://SRC/Level1.gd" id="1_hph7m"]
+[ext_resource type="PackedScene" uid="uid://clp0a4ff3jose" path="res://Sceans/level_2.tscn" id="2_o888i"]
+[ext_resource type="Texture2D" uid="uid://dd4vgiuhw1hyx" path="res://ASSETS/Misc/tile_0068.png" id="3_4xfa3"]
+[ext_resource type="Texture2D" uid="uid://bmc36vycrm6g0" path="res://ASSETS/Images/object/tilemap.png" id="4_sbvov"]
+[ext_resource type="PackedScene" uid="uid://rfbrfr8x5lre" path="res://Sceans/player.tscn" id="5_3hi3u"]
+[ext_resource type="PackedScene" uid="uid://dxryb1dsna2lw" path="res://Sceans/Background_level1.tscn" id="6_ucrp8"]
+[ext_resource type="PackedScene" uid="uid://ds7eese7nc1kw" path="res://Sceans/hazard_area.tscn" id="7_mys3v"]
+[ext_resource type="PackedScene" uid="uid://cqmdxl8p4ue5" path="res://Sceans/Keys.tscn" id="9_n46ci"]
+[ext_resource type="PackedScene" uid="uid://bficn4x0segye" path="res://Sceans/Wining_box.tscn" id="9_ybyft"]
+[ext_resource type="FontFile" uid="uid://chambj21cikbp" path="res://ASSETS/Font/ProtestGuerrilla-Regular.ttf" id="10_n68ur"]
+[ext_resource type="PackedScene" uid="uid://cs5haxf5j8cty" path="res://Sceans/timer.tscn" id="11_xdfsl"]
+[ext_resource type="PackedScene" uid="uid://bsdmwf6ca8dak" path="res://Sceans/hud.tscn" id="12_n2edc"]
+
+[sub_resource type="Animation" id="Animation_kp7bq"]
+resource_name = "CountDown"
+length = 5.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Count_Down_canvus/Count_Down_Gray:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Count_Down_canvus/Count_Down_Gray/Main_Center/Count_Dowm_Text:text")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.5, 1, 1.5, 1.9, 2.5, 3, 3.5, 4, 4.5, 4.8, 5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": ["Start in 10 secords", "Start in 9 secords", "Start in 8 secords", "Start in 7 secords", "Start in 6 secords", "Start in 5 secords", "Start in 4 secords", "Start in 3 secords", "Start in 2 secords", "Start in 1 secords", "GO!!!!"]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Count_Down_canvus:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 5.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+
+[sub_resource type="Animation" id="Animation_xevgy"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Count_Down_canvus/Count_Down_Gray:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Count_Down_canvus/Count_Down_Gray/Main_Center/Count_Dowm_Text:text")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": ["Start in 10 secords"]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Count_Down_canvus:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_txvaa"]
+_data = {
+"CountDown": SubResource("Animation_kp7bq"),
+"RESET": SubResource("Animation_xevgy")
+}
+
+[sub_resource type="Animation" id="Animation_uj10y"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Timer:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Keys:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Main_HUD:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+
+[sub_resource type="Animation" id="Animation_7eigi"]
+resource_name = "Timer_Start"
+length = 0.6
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Timer:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Keys:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.2, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Main_HUD:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_hre4e"]
+_data = {
+"RESET": SubResource("Animation_uj10y"),
+"Timer_Start": SubResource("Animation_7eigi")
+}
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3jsw2"]
+texture = ExtResource("4_sbvov")
+separation = Vector2i(1, 1)
+texture_region_size = Vector2i(18, 18)
+1:1/0 = 0
+1:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+1:1/0/physics_layer_0/angular_velocity = 0.0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+1:1/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+1:1/0/physics_layer_1/angular_velocity = 0.0
+2:1/0 = 0
+2:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+2:1/0/physics_layer_0/angular_velocity = 0.0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+2:1/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+2:1/0/physics_layer_1/angular_velocity = 0.0
+3:1/0 = 0
+3:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+3:1/0/physics_layer_0/angular_velocity = 0.0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+3:1/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+3:1/0/physics_layer_1/angular_velocity = 0.0
+0:2/0 = 0
+0:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:2/0/physics_layer_0/angular_velocity = 0.0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -6.98268, 6.98268, -7.33623, 7.15946, 6.0988, 6.98268, 6.98268, -9, 6.8059)
+0:2/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+0:2/0/physics_layer_1/angular_velocity = 0.0
+1:2/0 = 0
+1:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+1:2/0/physics_layer_0/angular_velocity = 0.0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+1:2/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+1:2/0/physics_layer_1/angular_velocity = 0.0
+2:2/0 = 0
+2:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+2:2/0/physics_layer_0/angular_velocity = 0.0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -6.98268, 6.98268, -7.33623, 7.15946, 6.0988, 6.98268, 6.98268, -9, 6.8059)
+2:2/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+2:2/0/physics_layer_1/angular_velocity = 0.0
+3:2/0 = 0
+3:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+3:2/0/physics_layer_0/angular_velocity = 0.0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -6.98268, 6.98268, -7.33623, 7.15946, 6.0988, 6.98268, 6.98268, -9, 6.8059)
+3:2/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+3:2/0/physics_layer_1/angular_velocity = 0.0
+0:1/0 = 0
+0:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:1/0/physics_layer_0/angular_velocity = 0.0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+0:1/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+0:1/0/physics_layer_1/angular_velocity = 0.0
+0:0/0 = 0
+0:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:0/0/physics_layer_0/angular_velocity = 0.0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+0:0/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+0:0/0/physics_layer_1/angular_velocity = 0.0
+1:0/0 = 0
+1:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+1:0/0/physics_layer_0/angular_velocity = 0.0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6.54074, -7.15946, 6.98268, -7.33623, 7.07107, 6.45235, 6.98268, 6.98268, -6.89429, 6.62913)
+1:0/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+1:0/0/physics_layer_1/angular_velocity = 0.0
+2:0/0 = 0
+2:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+2:0/0/physics_layer_0/angular_velocity = 0.0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6.54074, -7.15946, 6.98268, -7.33623, 7.07107, 6.45235, 6.98268, 6.98268, -6.89429, 6.62913)
+2:0/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+2:0/0/physics_layer_1/angular_velocity = 0.0
+3:0/0 = 0
+3:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+3:0/0/physics_layer_0/angular_velocity = 0.0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6.54074, -7.15946, 6.98268, -7.33623, 7.07107, 6.45235, 6.98268, 6.98268, -6.89429, 6.62913)
+3:0/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+3:0/0/physics_layer_1/angular_velocity = 0.0
+4:0/0 = 0
+4:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+4:0/0/physics_layer_0/angular_velocity = 0.0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+4:0/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+4:0/0/physics_layer_1/angular_velocity = 0.0
+4:1/0 = 0
+4:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+4:1/0/physics_layer_0/angular_velocity = 0.0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+4:1/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+4:1/0/physics_layer_1/angular_velocity = 0.0
+5:0/0 = 0
+5:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+5:0/0/physics_layer_0/angular_velocity = 0.0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+5:0/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+5:0/0/physics_layer_1/angular_velocity = 0.0
+5:1/0 = 0
+5:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+5:1/0/physics_layer_0/angular_velocity = 0.0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+5:1/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+5:1/0/physics_layer_1/angular_velocity = 0.0
+6:0/0 = 0
+6:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+6:0/0/physics_layer_0/angular_velocity = 0.0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+6:0/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+6:0/0/physics_layer_1/angular_velocity = 0.0
+6:1/0 = 0
+6:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+6:1/0/physics_layer_0/angular_velocity = 0.0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+6:1/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+6:1/0/physics_layer_1/angular_velocity = 0.0
+13:2/0 = 0
+13:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+13:2/0/physics_layer_0/angular_velocity = 0.0
+13:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+13:2/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+13:2/0/physics_layer_1/angular_velocity = 0.0
+13:3/0 = 0
+13:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+13:3/0/physics_layer_0/angular_velocity = 0.0
+13:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+13:3/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+13:3/0/physics_layer_1/angular_velocity = 0.0
+13:1/0 = 0
+13:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+13:1/0/physics_layer_0/angular_velocity = 0.0
+13:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+13:1/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+13:1/0/physics_layer_1/angular_velocity = 0.0
+10:0/0 = 0
+10:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+10:0/0/physics_layer_0/angular_velocity = 0.0
+10:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+10:0/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+10:0/0/physics_layer_1/angular_velocity = 0.0
+11:7/0 = 0
+11:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+11:7/0/physics_layer_0/angular_velocity = 0.0
+11:7/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+11:7/0/physics_layer_1/angular_velocity = 0.0
+7:1/0 = 0
+7:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+7:1/0/physics_layer_0/angular_velocity = 0.0
+7:1/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+7:1/0/physics_layer_1/angular_velocity = 0.0
+7:1/0/physics_layer_1/polygon_0/points = PackedVector2Array(-7.15946, -5.21491, 7.51301, -2.56326, 6.98268, 5.39169, -6.98268, 5.56847)
+8:1/0 = 0
+8:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+8:1/0/physics_layer_0/angular_velocity = 0.0
+8:1/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+8:1/0/physics_layer_1/angular_velocity = 0.0
+7:2/0 = 0
+7:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+7:2/0/physics_layer_0/angular_velocity = 0.0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6.54074, -7.15946, 6.98268, -7.33623, 7.07107, 6.45235, 6.98268, 6.98268, -6.89429, 6.62913)
+7:2/0/physics_layer_1/linear_velocity = Vector2(0, 0)
+7:2/0/physics_layer_1/angular_velocity = 0.0
+
+[sub_resource type="TileSet" id="TileSet_132q6"]
+tile_size = Vector2i(18, 18)
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 2
+physics_layer_1/collision_layer = 0
+physics_layer_1/collision_mask = 2
+sources/0 = SubResource("TileSetAtlasSource_3jsw2")
+
+[sub_resource type="LabelSettings" id="LabelSettings_2ihsp"]
+font = ExtResource("10_n68ur")
+font_color = Color(1, 0.439216, 0.639216, 1)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8l0ft"]
+size = Vector2(267, 21)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ggro8"]
+size = Vector2(269, 10)
+
+[node name="Level_ONe" type="Node2D"]
+position = Vector2(9, 0)
+script = ExtResource("1_hph7m")
+next_level = ExtResource("2_o888i")
+
+[node name="Player" parent="." instance=ExtResource("5_3hi3u")]
+position = Vector2(27, 133)
+
+[node name="Game cam" type="Camera2D" parent="."]
+position = Vector2(159, 85)
+limit_smoothed = true
+position_smoothing_enabled = true
+position_smoothing_speed = 10.0
+rotation_smoothing_enabled = true
+rotation_smoothing_speed = 10.0
+editor_draw_limits = true
+editor_draw_drag_margin = true
+
+[node name="Countdown" type="AnimationPlayer" parent="."]
+process_mode = 3
+libraries = {
+"": SubResource("AnimationLibrary_txvaa")
+}
+
+[node name="Game" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_hre4e")
+}
+
+[node name="Bg" parent="." instance=ExtResource("6_ucrp8")]
+
+[node name="Map" type="TileMap" parent="."]
+position = Vector2(0, -16)
+tile_set = SubResource("TileSet_132q6")
+format = 2
+layer_0/tile_data = PackedInt32Array(131072, 458752, 2, 196608, 458752, 2, 262144, 458752, 2, 327680, 458752, 2, 393216, 458752, 2, 458752, 458752, 2, 524288, 458752, 2, 589824, 458752, 2, 655360, 458752, 2, 131088, 458752, 2, 196624, 458752, 2, 262160, 458752, 2, 327696, 458752, 2, 393232, 458752, 2, 458768, 458752, 2, 524304, 458752, 2, 589840, 458752, 2, 655376, 458752, 2, 655375, 458752, 2, 655374, 458752, 2, 655373, 458752, 2, 655372, 458752, 2, 655371, 458752, 2, 655370, 458752, 2, 655369, 458752, 2, 655368, 458752, 2, 655367, 458752, 2, 655366, 458752, 2, 655365, 458752, 2, 655364, 458752, 2, 655363, 458752, 2, 655362, 458752, 2, 655361, 458752, 2, 524292, 0, 0, 327687, 0, 0, 393217, 0, 0, 524299, 0, 0, 65538, 458752, 2, 65539, 458752, 2, 65540, 458752, 2, 65541, 458752, 2, 65542, 458752, 2, 65543, 458752, 2, 65544, 458752, 2, 65545, 458752, 2, 65546, 458752, 2, 65547, 458752, 2, 65548, 458752, 2, 65549, 458752, 2, 65550, 458752, 2, 65551, 458752, 2, 65552, 458752, 2, 65536, 458752, 2, 65537, 458752, 2, 720912, 458752, 2, 720911, 458752, 2, 720910, 458752, 2, 720909, 458752, 2, 720908, 458752, 2, 720907, 458752, 2, 720906, 458752, 2, 720905, 458752, 2, 720904, 458752, 2, 720903, 458752, 2, 720902, 458752, 2, 720901, 458752, 2, 720900, 458752, 2, 720899, 458752, 2, 720898, 458752, 2, 720897, 458752, 2, 720896, 458752, 2, 393230, 0, 0, 393231, 0, 0)
+
+[node name="Timer" type="CanvasLayer" parent="."]
+visible = false
+
+[node name="Timer_Start" parent="Timer" instance=ExtResource("11_xdfsl")]
+position = Vector2(42, 13)
+
+[node name="Count_Down_canvus" type="CanvasLayer" parent="."]
+process_mode = 3
+visible = false
+
+[node name="Count_Down_Gray" type="ColorRect" parent="Count_Down_canvus"]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.898039)
+
+[node name="Main_Center" type="CenterContainer" parent="Count_Down_canvus/Count_Down_Gray"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Count_Dowm_Text" type="Label" parent="Count_Down_canvus/Count_Down_Gray/Main_Center"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Start in 10 secords"
+label_settings = SubResource("LabelSettings_2ihsp")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SPikes" type="StaticBody2D" parent="."]
+
+[node name="SPike_Area" type="CollisionShape2D" parent="SPikes"]
+position = Vector2(157, 169)
+shape = SubResource("RectangleShape2D_8l0ft")
+
+[node name="Spike" type="Sprite2D" parent="SPikes"]
+position = Vector2(26, 156)
+texture = ExtResource("3_4xfa3")
+
+[node name="Spike2" type="Sprite2D" parent="SPikes"]
+position = Vector2(182, 156)
+texture = ExtResource("3_4xfa3")
+
+[node name="spike3" type="Sprite2D" parent="SPikes"]
+position = Vector2(249, 156)
+texture = ExtResource("3_4xfa3")
+
+[node name="spike4" type="Sprite2D" parent="SPikes"]
+position = Vector2(266, 157)
+texture = ExtResource("3_4xfa3")
+
+[node name="Spike5" type="Sprite2D" parent="SPikes"]
+position = Vector2(282, 157)
+texture = ExtResource("3_4xfa3")
+
+[node name="Spoke6" type="Sprite2D" parent="SPikes"]
+position = Vector2(232, 156)
+texture = ExtResource("3_4xfa3")
+
+[node name="Spike7" type="Sprite2D" parent="SPikes"]
+position = Vector2(215, 156)
+texture = ExtResource("3_4xfa3")
+
+[node name="Spike8" type="Sprite2D" parent="SPikes"]
+position = Vector2(199, 156)
+texture = ExtResource("3_4xfa3")
+
+[node name="Spike9" type="Sprite2D" parent="SPikes"]
+position = Vector2(165, 156)
+texture = ExtResource("3_4xfa3")
+
+[node name="Spike10" type="Sprite2D" parent="SPikes"]
+position = Vector2(148, 156)
+texture = ExtResource("3_4xfa3")
+
+[node name="Spike11" type="Sprite2D" parent="SPikes"]
+position = Vector2(131, 157)
+texture = ExtResource("3_4xfa3")
+
+[node name="Spike12" type="Sprite2D" parent="SPikes"]
+position = Vector2(116, 156)
+texture = ExtResource("3_4xfa3")
+
+[node name="Spike13" type="Sprite2D" parent="SPikes"]
+position = Vector2(99, 156)
+texture = ExtResource("3_4xfa3")
+
+[node name="Spike14" type="Sprite2D" parent="SPikes"]
+position = Vector2(81, 156)
+texture = ExtResource("3_4xfa3")
+
+[node name="SPike15" type="Sprite2D" parent="SPikes"]
+position = Vector2(63, 156)
+texture = ExtResource("3_4xfa3")
+
+[node name="Spike16" type="Sprite2D" parent="SPikes"]
+position = Vector2(45, 156)
+texture = ExtResource("3_4xfa3")
+
+[node name="Hazard_Area" parent="." instance=ExtResource("7_mys3v")]
+
+[node name="Death" type="CollisionShape2D" parent="Hazard_Area"]
+position = Vector2(153.5, 159)
+shape = SubResource("RectangleShape2D_ggro8")
+debug_color = Color(1, 0.00392157, 0.0745098, 0.419608)
+
+[node name="Keys" type="Node2D" parent="."]
+visible = false
+
+[node name="Keys1" parent="Keys" instance=ExtResource("9_n46ci")]
+position = Vector2(63, 66)
+
+[node name="Keys5" parent="Keys" instance=ExtResource("9_n46ci")]
+position = Vector2(80, 116)
+
+[node name="Keys6" parent="Keys" instance=ExtResource("9_n46ci")]
+position = Vector2(137, 63)
+
+[node name="Keys7" parent="Keys" instance=ExtResource("9_n46ci")]
+position = Vector2(206, 116)
+
+[node name="Main_HUD" parent="." instance=ExtResource("12_n2edc")]
+visible = false
+
+[node name="Box" parent="." instance=ExtResource("9_ybyft")]
+position = Vector2(274, 58)
+
+[connection signal="key_Collected" from="Keys/Keys1" to="Main_HUD" method="_on_keys_1_key_collected"]
+[connection signal="key_Collected" from="Keys/Keys5" to="Main_HUD" method="_on_keys_1_key_collected"]
+[connection signal="key_Collected" from="Keys/Keys6" to="Main_HUD" method="_on_keys_1_key_collected"]
+[connection signal="key_Collected" from="Keys/Keys7" to="Main_HUD" method="_on_keys_1_key_collected"]
+[connection signal="key_Count" from="Box" to="Main_HUD" method="_on_box_key_count"]

@@ -1,0 +1,44 @@
+[gd_scene load_steps=6 format=3 uid="uid://ktuvip62716w"]
+
+[ext_resource type="Script" path="res://level1/level_1.gd" id="1_n7yn1"]
+[ext_resource type="PackedScene" uid="uid://c8g5s1dwaqn0t" path="res://mob/mob.tscn" id="2_bpxvd"]
+[ext_resource type="PackedScene" uid="uid://34dcq2dpin8m" path="res://player/player.tscn" id="3_ertwr"]
+[ext_resource type="PackedScene" uid="uid://cven6hev8fmef" path="res://HUD/hud.tscn" id="4_4sf56"]
+
+[sub_resource type="Curve2D" id="Curve2D_bky4p"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1152, 0, 0, 0, 0, 0, 1152, 648, 0, 0, 0, 0, 0, 648, 0, 0, 0, 0, 0, 0)
+}
+point_count = 5
+
+[node name="Level1" type="Node"]
+script = ExtResource("1_n7yn1")
+canh_mob = ExtResource("2_bpxvd")
+
+[node name="Player" parent="." instance=ExtResource("3_ertwr")]
+
+[node name="MobTimer" type="Timer" parent="."]
+
+[node name="StartPosition" type="Marker2D" parent="."]
+position = Vector2(576, 324)
+
+[node name="Level1Path" type="Path2D" parent="."]
+curve = SubResource("Curve2D_bky4p")
+
+[node name="Level1PathSpawn" type="PathFollow2D" parent="Level1Path"]
+
+[node name="GameTimer" type="Timer" parent="."]
+wait_time = 10.0
+
+[node name="LevelTimer" type="Timer" parent="."]
+wait_time = 0.5
+
+[node name="HUD" parent="." instance=ExtResource("4_4sf56")]
+
+[node name="Tg_Diem" type="Timer" parent="."]
+
+[connection signal="hit" from="Player" to="." method="game_over"]
+[connection signal="timeout" from="MobTimer" to="." method="_on_mob_timer_timeout"]
+[connection signal="timeout" from="GameTimer" to="." method="_on_game_timer_timeout"]
+[connection signal="timeout" from="LevelTimer" to="." method="_on_level_timer_timeout"]
+[connection signal="timeout" from="Tg_Diem" to="." method="_on_tg_diem_timeout"]

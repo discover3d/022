@@ -1,0 +1,153 @@
+[gd_scene load_steps=21 format=3 uid="uid://c6yp20jxo8l6r"]
+
+[ext_resource type="Script" path="res://scripts/character.gd" id="1_hjv1r"]
+[ext_resource type="Texture2D" uid="uid://sb450u7g10xm" path="res://assets/sprites/characters/GandalfHardcore Warrior.png" id="3_warnm"]
+[ext_resource type="Script" path="res://scripts/StateMachine/state_machine.gd" id="4_4f3f3"]
+[ext_resource type="Script" path="res://scripts/StateMachine/PlayerIdle.gd" id="5_ks2wf"]
+[ext_resource type="Script" path="res://scripts/StateMachine/PlayerWander.gd" id="6_m7u86"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i3vdr"]
+atlas = ExtResource("3_warnm")
+region = Rect2(0, 0, 80, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hfagf"]
+atlas = ExtResource("3_warnm")
+region = Rect2(80, 0, 80, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tt1gu"]
+atlas = ExtResource("3_warnm")
+region = Rect2(160, 0, 80, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ywcac"]
+atlas = ExtResource("3_warnm")
+region = Rect2(240, 0, 80, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n2ewx"]
+atlas = ExtResource("3_warnm")
+region = Rect2(320, 0, 80, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hbd3l"]
+atlas = ExtResource("3_warnm")
+region = Rect2(0, 64, 80, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u4dcm"]
+atlas = ExtResource("3_warnm")
+region = Rect2(80, 64, 80, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qe5l3"]
+atlas = ExtResource("3_warnm")
+region = Rect2(160, 64, 80, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5m18y"]
+atlas = ExtResource("3_warnm")
+region = Rect2(240, 64, 80, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_78ktx"]
+atlas = ExtResource("3_warnm")
+region = Rect2(320, 64, 80, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lrm8p"]
+atlas = ExtResource("3_warnm")
+region = Rect2(400, 64, 80, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1qoq2"]
+atlas = ExtResource("3_warnm")
+region = Rect2(480, 64, 80, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m78c3"]
+atlas = ExtResource("3_warnm")
+region = Rect2(560, 64, 80, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pdj65"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i3vdr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hfagf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tt1gu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ywcac")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n2ewx")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hbd3l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u4dcm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qe5l3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5m18y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_78ktx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lrm8p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1qoq2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m78c3")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v0ett"]
+size = Vector2(14, 43)
+
+[node name="Player" type="CharacterBody2D"]
+collision_layer = 2
+script = ExtResource("1_hjv1r")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(-1, -32)
+sprite_frames = SubResource("SpriteFrames_pdj65")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -22.5)
+shape = SubResource("RectangleShape2D_v0ett")
+
+[node name="playerName" type="Label" parent="."]
+texture_filter = 2
+offset_left = -30.0
+offset_top = -62.0
+offset_right = 84.0
+offset_bottom = -39.0
+scale = Vector2(0.52, 0.44)
+text = "<playerName>"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="State Machine" type="Node" parent="." node_paths=PackedStringArray("initial_state")]
+script = ExtResource("4_4f3f3")
+initial_state = NodePath("Wander")
+
+[node name="Idle" type="Node" parent="State Machine" node_paths=PackedStringArray("player", "sprite")]
+script = ExtResource("5_ks2wf")
+player = NodePath("../..")
+sprite = NodePath("../../AnimatedSprite2D")
+
+[node name="Wander" type="Node" parent="State Machine" node_paths=PackedStringArray("player", "sprite")]
+script = ExtResource("6_m7u86")
+player = NodePath("../..")
+sprite = NodePath("../../AnimatedSprite2D")

@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://c2570ch8qsa4u"]
+
+[ext_resource type="Script" path="res://SRC/Keys.gd" id="1_8yb10"]
+[ext_resource type="Texture2D" uid="uid://cxaff7r53wpk5" path="res://ASSETS/Misc/tile_0027.png" id="1_m5v0p"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6xgls"]
+
+[node name="Key_area_2d" type="Area2D" groups=["Keys"]]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_8yb10")
+
+[node name="Key_art" type="Sprite2D" parent="."]
+texture = ExtResource("1_m5v0p")
+
+[node name="Key_area" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_6xgls")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

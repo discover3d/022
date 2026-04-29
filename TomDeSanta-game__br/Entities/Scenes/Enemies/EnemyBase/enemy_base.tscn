@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://dgejl2h3l0ts7"]
+
+[ext_resource type="Script" uid="uid://dgv0qyd6b1qiv" path="res://Entities/Scripts/Enemies/EnemyBase/enemy_base.gd" id="1_14p1c"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hbc80"]
+size = Vector2(40, 80)
+
+[sub_resource type="BlackboardPlan" id="BlackboardPlan_27wlw"]
+
+[node name="EnemyBase" type="CharacterBody2D"]
+script = ExtResource("1_14p1c")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(20, 40)
+shape = SubResource("RectangleShape2D_hbc80")
+
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="."]
+
+[node name="BTPlayer" type="BTPlayer" parent="."]
+blackboard_plan = SubResource("BlackboardPlan_27wlw")

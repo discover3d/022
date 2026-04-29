@@ -1,0 +1,1425 @@
+[gd_scene load_steps=41 format=3 uid="uid://f0kdk70186c0"]
+
+[ext_resource type="Texture2D" uid="uid://bmc36vycrm6g0" path="res://ASSETS/Images/object/tilemap.png" id="1_83vjl"]
+[ext_resource type="Script" path="res://SRC/screat_ending.gd" id="1_md1kw"]
+[ext_resource type="PackedScene" uid="uid://dp05igbqaoqjq" path="res://Sceans/player_glitch.tscn" id="3_vo7d6"]
+[ext_resource type="Script" path="res://addons/TIMER/addons/random_timer_plugin/random_timer.gd" id="4_1k5ft"]
+[ext_resource type="PackedScene" uid="uid://1q7ox68anxpk" path="res://Sceans/gltch_key.tscn" id="4_fumho"]
+[ext_resource type="PackedScene" uid="uid://ds7eese7nc1kw" path="res://Sceans/hazard_area.tscn" id="5_abr1v"]
+[ext_resource type="PackedScene" uid="uid://0v2lnk1lafu8" path="res://Sceans/glitch_box.tscn" id="6_wn2wk"]
+[ext_resource type="PackedScene" uid="uid://c15xgmlersmpi" path="res://Sceans/hud_glitch.tscn" id="7_68moj"]
+[ext_resource type="AudioStream" uid="uid://o1y8uv2fo87o" path="res://ASSETS/Audio/492057494c4c204b494c4c20594f55/EBKEQRJAIFHFGV2FKIQFST2VEBJUKRKLEBEVGICJJYQEQRKMJQQE6URAKREEKICGJFGEKUZA.mp3" id="8_ulep3"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dlenu"]
+texture = ExtResource("1_83vjl")
+separation = Vector2i(1, 1)
+texture_region_size = Vector2i(18, 18)
+0:0/0 = 0
+0:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:0/0/physics_layer_0/angular_velocity = 0.0
+1:0/0 = 0
+1:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+1:0/0/physics_layer_0/angular_velocity = 0.0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+2:0/0 = 0
+2:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+2:0/0/physics_layer_0/angular_velocity = 0.0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+3:0/0 = 0
+3:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+3:0/0/physics_layer_0/angular_velocity = 0.0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+4:0/0 = 0
+4:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+4:0/0/physics_layer_0/angular_velocity = 0.0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+5:0/0 = 0
+5:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+5:0/0/physics_layer_0/angular_velocity = 0.0
+5:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+6:0/0 = 0
+6:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+6:0/0/physics_layer_0/angular_velocity = 0.0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+7:0/0 = 0
+7:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+7:0/0/physics_layer_0/angular_velocity = 0.0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+8:0/0 = 0
+8:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+8:0/0/physics_layer_0/angular_velocity = 0.0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+9:0/0 = 0
+9:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+9:0/0/physics_layer_0/angular_velocity = 0.0
+9:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+10:0/0 = 0
+10:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+10:0/0/physics_layer_0/angular_velocity = 0.0
+10:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+11:0/0 = 0
+11:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+11:0/0/physics_layer_0/angular_velocity = 0.0
+11:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+12:0/0 = 0
+12:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+12:0/0/physics_layer_0/angular_velocity = 0.0
+12:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+13:0/0 = 0
+13:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+13:0/0/physics_layer_0/angular_velocity = 0.0
+13:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+14:0/0 = 0
+14:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+14:0/0/physics_layer_0/angular_velocity = 0.0
+14:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+15:0/0 = 0
+15:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+15:0/0/physics_layer_0/angular_velocity = 0.0
+15:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+16:0/0 = 0
+16:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+16:0/0/physics_layer_0/angular_velocity = 0.0
+16:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+17:0/0 = 0
+17:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+17:0/0/physics_layer_0/angular_velocity = 0.0
+17:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+18:0/0 = 0
+18:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+18:0/0/physics_layer_0/angular_velocity = 0.0
+18:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+19:0/0 = 0
+19:0/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+19:0/0/physics_layer_0/angular_velocity = 0.0
+19:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+19:1/0 = 0
+19:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+19:1/0/physics_layer_0/angular_velocity = 0.0
+18:1/0 = 0
+18:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+18:1/0/physics_layer_0/angular_velocity = 0.0
+17:1/0 = 0
+17:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+17:1/0/physics_layer_0/angular_velocity = 0.0
+17:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+16:1/0 = 0
+16:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+16:1/0/physics_layer_0/angular_velocity = 0.0
+16:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+15:1/0 = 0
+15:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+15:1/0/physics_layer_0/angular_velocity = 0.0
+15:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+14:1/0 = 0
+14:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+14:1/0/physics_layer_0/angular_velocity = 0.0
+14:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+13:1/0 = 0
+13:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+13:1/0/physics_layer_0/angular_velocity = 0.0
+13:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+12:1/0 = 0
+12:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+12:1/0/physics_layer_0/angular_velocity = 0.0
+12:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+11:1/0 = 0
+11:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+11:1/0/physics_layer_0/angular_velocity = 0.0
+11:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+10:1/0 = 0
+10:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+10:1/0/physics_layer_0/angular_velocity = 0.0
+10:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+9:1/0 = 0
+9:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+9:1/0/physics_layer_0/angular_velocity = 0.0
+9:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+8:1/0 = 0
+8:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+8:1/0/physics_layer_0/angular_velocity = 0.0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+7:1/0 = 0
+7:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+7:1/0/physics_layer_0/angular_velocity = 0.0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+6:1/0 = 0
+6:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+6:1/0/physics_layer_0/angular_velocity = 0.0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+5:1/0 = 0
+5:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+5:1/0/physics_layer_0/angular_velocity = 0.0
+5:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+4:1/0 = 0
+4:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+4:1/0/physics_layer_0/angular_velocity = 0.0
+4:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+3:1/0 = 0
+3:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+3:1/0/physics_layer_0/angular_velocity = 0.0
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+2:1/0 = 0
+2:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+2:1/0/physics_layer_0/angular_velocity = 0.0
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+1:1/0 = 0
+1:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+1:1/0/physics_layer_0/angular_velocity = 0.0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+0:1/0 = 0
+0:1/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:1/0/physics_layer_0/angular_velocity = 0.0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+0:2/0 = 0
+0:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:2/0/physics_layer_0/angular_velocity = 0.0
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+1:2/0 = 0
+1:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+1:2/0/physics_layer_0/angular_velocity = 0.0
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+2:2/0 = 0
+2:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+2:2/0/physics_layer_0/angular_velocity = 0.0
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+3:2/0 = 0
+3:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+3:2/0/physics_layer_0/angular_velocity = 0.0
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+4:2/0 = 0
+4:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+4:2/0/physics_layer_0/angular_velocity = 0.0
+4:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+5:2/0 = 0
+5:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+5:2/0/physics_layer_0/angular_velocity = 0.0
+5:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+6:2/0 = 0
+6:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+6:2/0/physics_layer_0/angular_velocity = 0.0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+7:2/0 = 0
+7:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+7:2/0/physics_layer_0/angular_velocity = 0.0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+8:2/0 = 0
+8:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+8:2/0/physics_layer_0/angular_velocity = 0.0
+8:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+9:2/0 = 0
+9:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+9:2/0/physics_layer_0/angular_velocity = 0.0
+9:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+10:2/0 = 0
+10:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+10:2/0/physics_layer_0/angular_velocity = 0.0
+11:2/0 = 0
+11:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+11:2/0/physics_layer_0/angular_velocity = 0.0
+12:2/0 = 0
+12:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+12:2/0/physics_layer_0/angular_velocity = 0.0
+12:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+13:2/0 = 0
+13:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+13:2/0/physics_layer_0/angular_velocity = 0.0
+13:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+14:2/0 = 0
+14:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+14:2/0/physics_layer_0/angular_velocity = 0.0
+14:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+15:2/0 = 0
+15:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+15:2/0/physics_layer_0/angular_velocity = 0.0
+15:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+16:2/0 = 0
+16:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+16:2/0/physics_layer_0/angular_velocity = 0.0
+16:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+17:2/0 = 0
+17:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+17:2/0/physics_layer_0/angular_velocity = 0.0
+17:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+18:2/0 = 0
+18:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+18:2/0/physics_layer_0/angular_velocity = 0.0
+18:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+19:2/0 = 0
+19:2/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+19:2/0/physics_layer_0/angular_velocity = 0.0
+19:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+19:3/0 = 0
+19:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+19:3/0/physics_layer_0/angular_velocity = 0.0
+18:3/0 = 0
+18:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+18:3/0/physics_layer_0/angular_velocity = 0.0
+17:3/0 = 0
+17:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+17:3/0/physics_layer_0/angular_velocity = 0.0
+16:3/0 = 0
+16:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+16:3/0/physics_layer_0/angular_velocity = 0.0
+15:3/0 = 0
+15:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+15:3/0/physics_layer_0/angular_velocity = 0.0
+14:3/0 = 0
+14:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+14:3/0/physics_layer_0/angular_velocity = 0.0
+13:3/0 = 0
+13:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+13:3/0/physics_layer_0/angular_velocity = 0.0
+12:3/0 = 0
+12:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+12:3/0/physics_layer_0/angular_velocity = 0.0
+12:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+11:3/0 = 0
+11:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+11:3/0/physics_layer_0/angular_velocity = 0.0
+11:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+10:3/0 = 0
+10:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+10:3/0/physics_layer_0/angular_velocity = 0.0
+10:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+9:3/0 = 0
+9:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+9:3/0/physics_layer_0/angular_velocity = 0.0
+9:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+8:3/0 = 0
+8:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+8:3/0/physics_layer_0/angular_velocity = 0.0
+8:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-7.625, -0.375, 9, -0.875, 9, 9, -7.75, 9)
+7:3/0 = 0
+7:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+7:3/0/physics_layer_0/angular_velocity = 0.0
+7:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+6:3/0 = 0
+6:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+6:3/0/physics_layer_0/angular_velocity = 0.0
+6:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+6:4/0 = 0
+6:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+6:4/0/physics_layer_0/angular_velocity = 0.0
+6:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+5:4/0 = 0
+5:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+5:4/0/physics_layer_0/angular_velocity = 0.0
+5:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+4:4/0 = 0
+4:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+4:4/0/physics_layer_0/angular_velocity = 0.0
+4:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+3:4/0 = 0
+3:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+3:4/0/physics_layer_0/angular_velocity = 0.0
+3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+2:4/0 = 0
+2:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+2:4/0/physics_layer_0/angular_velocity = 0.0
+2:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+1:4/0 = 0
+1:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+1:4/0/physics_layer_0/angular_velocity = 0.0
+1:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+0:4/0 = 0
+0:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:4/0/physics_layer_0/angular_velocity = 0.0
+0:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+0:3/0 = 0
+0:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:3/0/physics_layer_0/angular_velocity = 0.0
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+1:3/0 = 0
+1:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+1:3/0/physics_layer_0/angular_velocity = 0.0
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+2:3/0 = 0
+2:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+2:3/0/physics_layer_0/angular_velocity = 0.0
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+3:3/0 = 0
+3:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+3:3/0/physics_layer_0/angular_velocity = 0.0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+4:3/0 = 0
+4:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+4:3/0/physics_layer_0/angular_velocity = 0.0
+4:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+5:3/0 = 0
+5:3/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+5:3/0/physics_layer_0/angular_velocity = 0.0
+5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+19:4/0 = 0
+19:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+19:4/0/physics_layer_0/angular_velocity = 0.0
+19:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+18:4/0 = 0
+18:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+18:4/0/physics_layer_0/angular_velocity = 0.0
+18:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+17:4/0 = 0
+17:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+17:4/0/physics_layer_0/angular_velocity = 0.0
+17:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+16:4/0 = 0
+16:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+16:4/0/physics_layer_0/angular_velocity = 0.0
+16:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+15:4/0 = 0
+15:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+15:4/0/physics_layer_0/angular_velocity = 0.0
+15:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+14:4/0 = 0
+14:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+14:4/0/physics_layer_0/angular_velocity = 0.0
+14:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+13:4/0 = 0
+13:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+13:4/0/physics_layer_0/angular_velocity = 0.0
+13:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+12:4/0 = 0
+12:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+12:4/0/physics_layer_0/angular_velocity = 0.0
+12:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+11:4/0 = 0
+11:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+11:4/0/physics_layer_0/angular_velocity = 0.0
+11:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+10:4/0 = 0
+10:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+10:4/0/physics_layer_0/angular_velocity = 0.0
+10:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+9:4/0 = 0
+9:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+9:4/0/physics_layer_0/angular_velocity = 0.0
+9:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+8:4/0 = 0
+8:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+8:4/0/physics_layer_0/angular_velocity = 0.0
+8:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+7:4/0 = 0
+7:4/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+7:4/0/physics_layer_0/angular_velocity = 0.0
+7:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+2:5/0 = 0
+2:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+2:5/0/physics_layer_0/angular_velocity = 0.0
+2:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+1:5/0 = 0
+1:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+1:5/0/physics_layer_0/angular_velocity = 0.0
+1:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+0:5/0 = 0
+0:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:5/0/physics_layer_0/angular_velocity = 0.0
+0:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+3:5/0 = 0
+3:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+3:5/0/physics_layer_0/angular_velocity = 0.0
+3:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+4:5/0 = 0
+4:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+4:5/0/physics_layer_0/angular_velocity = 0.0
+4:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+5:5/0 = 0
+5:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+5:5/0/physics_layer_0/angular_velocity = 0.0
+5:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+6:5/0 = 0
+6:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+6:5/0/physics_layer_0/angular_velocity = 0.0
+6:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+7:5/0 = 0
+7:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+7:5/0/physics_layer_0/angular_velocity = 0.0
+7:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+8:5/0 = 0
+8:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+8:5/0/physics_layer_0/angular_velocity = 0.0
+8:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+9:5/0 = 0
+9:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+9:5/0/physics_layer_0/angular_velocity = 0.0
+9:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+10:5/0 = 0
+10:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+10:5/0/physics_layer_0/angular_velocity = 0.0
+10:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+11:5/0 = 0
+11:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+11:5/0/physics_layer_0/angular_velocity = 0.0
+11:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+12:5/0 = 0
+12:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+12:5/0/physics_layer_0/angular_velocity = 0.0
+12:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+13:5/0 = 0
+13:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+13:5/0/physics_layer_0/angular_velocity = 0.0
+13:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+14:5/0 = 0
+14:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+14:5/0/physics_layer_0/angular_velocity = 0.0
+14:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+15:5/0 = 0
+15:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+15:5/0/physics_layer_0/angular_velocity = 0.0
+15:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+16:5/0 = 0
+16:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+16:5/0/physics_layer_0/angular_velocity = 0.0
+16:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+17:5/0 = 0
+17:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+17:5/0/physics_layer_0/angular_velocity = 0.0
+17:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+18:5/0 = 0
+18:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+18:5/0/physics_layer_0/angular_velocity = 0.0
+18:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+19:5/0 = 0
+19:5/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+19:5/0/physics_layer_0/angular_velocity = 0.0
+19:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+19:6/0 = 0
+19:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+19:6/0/physics_layer_0/angular_velocity = 0.0
+19:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+18:6/0 = 0
+18:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+18:6/0/physics_layer_0/angular_velocity = 0.0
+18:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+17:6/0 = 0
+17:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+17:6/0/physics_layer_0/angular_velocity = 0.0
+17:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+16:6/0 = 0
+16:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+16:6/0/physics_layer_0/angular_velocity = 0.0
+16:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+15:6/0 = 0
+15:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+15:6/0/physics_layer_0/angular_velocity = 0.0
+15:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+14:6/0 = 0
+14:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+14:6/0/physics_layer_0/angular_velocity = 0.0
+14:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+13:6/0 = 0
+13:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+13:6/0/physics_layer_0/angular_velocity = 0.0
+13:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+12:6/0 = 0
+12:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+12:6/0/physics_layer_0/angular_velocity = 0.0
+12:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+11:6/0 = 0
+11:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+11:6/0/physics_layer_0/angular_velocity = 0.0
+11:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+10:6/0 = 0
+10:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+10:6/0/physics_layer_0/angular_velocity = 0.0
+10:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+9:6/0 = 0
+9:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+9:6/0/physics_layer_0/angular_velocity = 0.0
+9:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+8:6/0 = 0
+8:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+8:6/0/physics_layer_0/angular_velocity = 0.0
+8:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+7:6/0 = 0
+7:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+7:6/0/physics_layer_0/angular_velocity = 0.0
+7:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+6:6/0 = 0
+6:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+6:6/0/physics_layer_0/angular_velocity = 0.0
+6:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+5:6/0 = 0
+5:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+5:6/0/physics_layer_0/angular_velocity = 0.0
+5:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+4:6/0 = 0
+4:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+4:6/0/physics_layer_0/angular_velocity = 0.0
+4:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+3:6/0 = 0
+3:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+3:6/0/physics_layer_0/angular_velocity = 0.0
+3:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+2:6/0 = 0
+2:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+2:6/0/physics_layer_0/angular_velocity = 0.0
+1:6/0 = 0
+1:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+1:6/0/physics_layer_0/angular_velocity = 0.0
+0:6/0 = 0
+0:6/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:6/0/physics_layer_0/angular_velocity = 0.0
+0:6/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+0:7/0 = 0
+0:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:7/0/physics_layer_0/angular_velocity = 0.0
+0:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+1:7/0 = 0
+1:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+1:7/0/physics_layer_0/angular_velocity = 0.0
+1:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+2:7/0 = 0
+2:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+2:7/0/physics_layer_0/angular_velocity = 0.0
+2:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+3:7/0 = 0
+3:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+3:7/0/physics_layer_0/angular_velocity = 0.0
+3:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+4:7/0 = 0
+4:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+4:7/0/physics_layer_0/angular_velocity = 0.0
+4:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+5:7/0 = 0
+5:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+5:7/0/physics_layer_0/angular_velocity = 0.0
+5:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+6:7/0 = 0
+6:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+6:7/0/physics_layer_0/angular_velocity = 0.0
+6:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+7:7/0 = 0
+7:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+7:7/0/physics_layer_0/angular_velocity = 0.0
+7:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+8:7/0 = 0
+8:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+8:7/0/physics_layer_0/angular_velocity = 0.0
+8:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+9:7/0 = 0
+9:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+9:7/0/physics_layer_0/angular_velocity = 0.0
+9:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+10:7/0 = 0
+10:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+10:7/0/physics_layer_0/angular_velocity = 0.0
+10:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+11:7/0 = 0
+11:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+11:7/0/physics_layer_0/angular_velocity = 0.0
+11:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+12:7/0 = 0
+12:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+12:7/0/physics_layer_0/angular_velocity = 0.0
+12:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+13:7/0 = 0
+13:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+13:7/0/physics_layer_0/angular_velocity = 0.0
+13:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+14:7/0 = 0
+14:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+14:7/0/physics_layer_0/angular_velocity = 0.0
+14:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+15:7/0 = 0
+15:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+15:7/0/physics_layer_0/angular_velocity = 0.0
+15:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+16:7/0 = 0
+16:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+16:7/0/physics_layer_0/angular_velocity = 0.0
+16:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+17:7/0 = 0
+17:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+17:7/0/physics_layer_0/angular_velocity = 0.0
+17:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+18:7/0 = 0
+18:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+18:7/0/physics_layer_0/angular_velocity = 0.0
+18:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+19:7/0 = 0
+19:7/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+19:7/0/physics_layer_0/angular_velocity = 0.0
+19:7/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+19:8/0 = 0
+19:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+19:8/0/physics_layer_0/angular_velocity = 0.0
+19:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+18:8/0 = 0
+18:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+18:8/0/physics_layer_0/angular_velocity = 0.0
+18:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+17:8/0 = 0
+17:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+17:8/0/physics_layer_0/angular_velocity = 0.0
+17:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+16:8/0 = 0
+16:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+16:8/0/physics_layer_0/angular_velocity = 0.0
+16:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+15:8/0 = 0
+15:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+15:8/0/physics_layer_0/angular_velocity = 0.0
+15:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+14:8/0 = 0
+14:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+14:8/0/physics_layer_0/angular_velocity = 0.0
+14:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+13:8/0 = 0
+13:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+13:8/0/physics_layer_0/angular_velocity = 0.0
+13:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+12:8/0 = 0
+12:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+12:8/0/physics_layer_0/angular_velocity = 0.0
+12:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+11:8/0 = 0
+11:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+11:8/0/physics_layer_0/angular_velocity = 0.0
+11:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+10:8/0 = 0
+10:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+10:8/0/physics_layer_0/angular_velocity = 0.0
+10:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+9:8/0 = 0
+9:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+9:8/0/physics_layer_0/angular_velocity = 0.0
+9:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+8:8/0 = 0
+8:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+8:8/0/physics_layer_0/angular_velocity = 0.0
+8:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+7:8/0 = 0
+7:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+7:8/0/physics_layer_0/angular_velocity = 0.0
+7:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+6:8/0 = 0
+6:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+6:8/0/physics_layer_0/angular_velocity = 0.0
+6:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+5:8/0 = 0
+5:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+5:8/0/physics_layer_0/angular_velocity = 0.0
+5:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+4:8/0 = 0
+4:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+4:8/0/physics_layer_0/angular_velocity = 0.0
+4:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+3:8/0 = 0
+3:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+3:8/0/physics_layer_0/angular_velocity = 0.0
+3:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+2:8/0 = 0
+2:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+2:8/0/physics_layer_0/angular_velocity = 0.0
+2:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+1:8/0 = 0
+1:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+1:8/0/physics_layer_0/angular_velocity = 0.0
+1:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+0:8/0 = 0
+0:8/0/physics_layer_0/linear_velocity = Vector2(0, 0)
+0:8/0/physics_layer_0/angular_velocity = 0.0
+0:8/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9, -9, 9, -9, 9, 9, -9, 9)
+
+[sub_resource type="TileSet" id="TileSet_fvu7l"]
+tile_size = Vector2i(18, 18)
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 2
+sources/0 = SubResource("TileSetAtlasSource_dlenu")
+
+[sub_resource type="Animation" id="Animation_58si3"]
+resource_name = "Gltich"
+length = 1.5
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Main/Gltch_ENable:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.025, 1.1, 1.225, 1.325, 1.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Color(0.984314, 0.705882, 0.756863, 0.0941176), Color(0.984314, 0.705882, 0.756863, 0.447059), Color(0.984314, 0.705882, 0.756863, 0.501961), Color(0, 0.945098, 0.486275, 0.0941176), Color(0, 0.890196, 0.964706, 0.0941176), Color(1, 0.690196, 0.694118, 0.0941176), Color(0.964706, 0.752941, 0, 0.0941176), Color(0.729412, 0.768627, 1, 0.0941176), Color(0.984314, 0.705882, 0.756863, 0.0941176), Color(0.729412, 0.768627, 1, 0.0941176), Color(0.984314, 0.705882, 0.756863, 0.0941176), Color(0, 0.945098, 0.486275, 0.0941176), Color(0, 0.890196, 0.964706, 0.0823529), Color(1, 0.690196, 0.694118, 0.329412), Color(0.964706, 0.752941, 0, 0.317647)]
+}
+
+[sub_resource type="Animation" id="Animation_5ql7k"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Main/Gltch_ENable:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0.984314, 0.705882, 0.756863, 0.0941176)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_4ytc5"]
+_data = {
+"Gltich": SubResource("Animation_58si3"),
+"RESET": SubResource("Animation_5ql7k")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y8t4f"]
+size = Vector2(1147, 18)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uyd3j"]
+size = Vector2(13, 190)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xg3we"]
+size = Vector2(33, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3557j"]
+size = Vector2(248, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bdqwx"]
+size = Vector2(322, 28)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ccn0b"]
+size = Vector2(12, 557)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6seqx"]
+size = Vector2(84, 11)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e7n6f"]
+size = Vector2(105, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wumc2"]
+size = Vector2(86.5, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lvm4y"]
+size = Vector2(52, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6oxo0"]
+size = Vector2(56, 1625.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kr6la"]
+size = Vector2(100, 1623)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k213y"]
+size = Vector2(2534, 208)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3kgd6"]
+size = Vector2(17, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uu5fp"]
+size = Vector2(7, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_knyt3"]
+size = Vector2(7, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_748c8"]
+size = Vector2(7.5, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2oicj"]
+size = Vector2(196, 9)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qyedv"]
+size = Vector2(16, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x7lt2"]
+size = Vector2(8, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_inngo"]
+size = Vector2(8, 52)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0l5da"]
+size = Vector2(7, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wtcvg"]
+size = Vector2(7, 34)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kcu3u"]
+size = Vector2(8, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cgeis"]
+size = Vector2(8, 34)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_78h26"]
+size = Vector2(7, 53)
+
+[node name="Screat_Ending" type="Node2D"]
+script = ExtResource("1_md1kw")
+
+[node name="Player_GLitch" parent="." instance=ExtResource("3_vo7d6")]
+position = Vector2(-347, 218)
+
+[node name="Spookey" type="AudioStreamPlayer2D" parent="Player_GLitch"]
+stream = ExtResource("8_ulep3")
+pitch_scale = 0.68
+bus = &"Horror"
+
+[node name="RandomTimer" type="Timer" parent="Player_GLitch"]
+process_callback = 0
+wait_time = 10.0
+autostart = true
+script = ExtResource("4_1k5ft")
+variance = 15.0
+randomize_on_timeout = false
+
+[node name="HUD" type="Camera2D" parent="."]
+
+[node name="Glich_LEvel" type="TileMap" parent="."]
+tile_set = SubResource("TileSet_fvu7l")
+format = 2
+layer_0/tile_data = PackedInt32Array(655360, 131072, 6, 655361, 131072, 6, 655362, 131072, 6, 655363, 131072, 6, 655364, 131072, 6, 655365, 131072, 6, 655366, 131072, 6, 655367, 131072, 6, 655368, 131072, 6, 655369, 131072, 6, 655370, 131072, 6, 655371, 131072, 6, 655372, 131072, 6, 655373, 131072, 6, 655374, 131072, 6, 655375, 131072, 6, 655376, 131072, 6, 655377, 131072, 6, 655378, 131072, 6, 655379, 131072, 6, 655380, 131072, 6, 655381, 131072, 6, 655382, 131072, 6, 655383, 131072, 6, 655384, 131072, 6, 655385, 131072, 6, 655386, 131072, 6, 655387, 131072, 6, 655388, 131072, 6, 655389, 131072, 6, 655390, 131072, 6, 655391, 131072, 6, 655392, 131072, 6, 655393, 131072, 6, 655394, 131072, 6, 655395, 131072, 6, 655396, 131072, 6, 655397, 131072, 6, 655398, 131072, 6, 655399, 131072, 6, 655400, 131072, 6, 655401, 131072, 6, 655402, 131072, 6, 655403, 131072, 6, 655404, 131072, 6, 655405, 131072, 6, 655406, 131072, 6, 655407, 131072, 6, 655408, 131072, 6, 655409, 131072, 6, 655410, 131072, 6, 655411, 131072, 6, 655412, 131072, 6, 655413, 131072, 6, 655414, 131072, 6, 655415, 131072, 6, 655416, 131072, 6, 655417, 131072, 6, 655418, 131072, 6, 655419, 131072, 6, 655420, 131072, 6, 655421, 131072, 6, 655422, 131072, 6, 655423, 131072, 6, 655424, 131072, 6, 720895, 131072, 6, 720894, 131072, 6, 720893, 131072, 6, 720892, 131072, 6, 720891, 131072, 6, 720890, 131072, 6, 720889, 131072, 6, 720888, 131072, 6, 720887, 131072, 6, 720886, 131072, 6, 720885, 131072, 6, 720884, 131072, 6, 720883, 131072, 6, 720882, 131072, 6, 720881, 131072, 6, 720880, 131072, 6, 720879, 131072, 6, 720878, 327680, 0, 720877, 327680, 0, 720876, 327680, 0, 720875, 327680, 0, 720874, 131072, 6, 720873, 131072, 6, 720872, 131072, 6, 720871, 131072, 6, 720870, 131072, 6, 720869, 131072, 6, 720868, 131072, 6, 720867, 131072, 6, 720866, 131072, 6, 720865, 131072, 6, 720864, 131072, 6, 720863, 131072, 6, 720862, 131072, 6, 720861, 131072, 6, 720860, 131072, 6, 720859, 131072, 6, 720858, 131072, 6, 720857, 131072, 6, 720856, 131072, 6, 720855, 131072, 6, 720854, 131072, 6, 720853, 131072, 6, 720852, 131072, 6, 720851, 131072, 6, 720850, 131072, 6, 720849, 131072, 6, 720848, 131072, 6, 720847, 131072, 6, 720846, 131072, 6, 720845, 131072, 6, 720844, 131072, 6, 720843, 131072, 6, 720842, 131072, 6, 720841, 131072, 6, 720840, 131072, 6, 720839, 131072, 6, 720838, 131072, 6, 720837, 131072, 6, 720836, 131072, 6, 720835, 131072, 6, 655299, 131072, 6, 589763, 131072, 6, 524228, 131072, 6, 458692, 131072, 6, 393157, 131072, 6, 327621, 131072, 6, 262086, 131072, 6, 196550, 131072, 6, 131015, 131072, 6, 65479, 131072, 6, -56, 131072, 6, -65592, 131072, 6, -131127, 131072, 6, -196663, 131072, 6, -262198, 131072, 6, -327734, 131072, 6, -393269, 131072, 6, -458805, 131072, 6, -524340, 131072, 6, -589876, 131072, 6, -655411, 131072, 6, -720947, 131072, 6, -786482, 131072, 6, -852018, 131072, 6, -917553, 131072, 6, -983089, 131072, 6, -1048624, 131072, 6, -1114160, 131072, 6, -1179695, 131072, 6, -1245231, 131072, 6, -1310766, 131072, 6, -1310765, 131072, 6, -1310764, 131072, 6, -1376299, 131072, 6, -1376298, 131072, 6, -1376297, 131072, 6, -1376296, 131072, 6, -1376295, 131072, 6, -1441830, 131072, 6, -1441829, 131072, 6, -1441828, 131072, 6, -1441827, 131072, 6, -1441826, 131072, 6, -1507361, 131072, 6, -1507360, 131072, 6, -1507359, 131072, 6, -1507358, 131072, 6, -1507357, 131072, 6, -1507356, 131072, 6, -1572891, 131072, 6, -1572890, 131072, 6, -1572889, 131072, 6, -1572888, 131072, 6, -1572887, 131072, 6, -1638422, 131072, 6, -1638421, 131072, 6, -1638420, 131072, 6, -1638419, 131072, 6, -1638418, 131072, 6, -1703953, 131072, 6, -1703952, 131072, 6, -1703951, 131072, 6, -1703950, 131072, 6, -1703949, 131072, 6, -1769484, 131072, 6, -1769483, 131072, 6, -1769482, 131072, 6, -1769481, 131072, 6, -1835016, 131072, 6, -1900551, 131072, 6, -1966086, 131072, 6, -2031621, 131072, 6, -2097156, 131072, 6, -2162691, 131072, 6, -2228226, 131072, 6, -2228225, 131072, 6, -2359296, 131072, 6, -2424831, 131072, 6, -2490366, 131072, 6, -2555901, 131072, 6, -2621436, 131072, 6, -2686971, 131072, 6, -2752506, 131072, 6, -2818041, 131072, 6, -2883576, 131072, 6, -2949111, 131072, 6, -3014646, 131072, 6, -3080181, 131072, 6, -3145716, 131072, 6, -3211251, 131072, 6, -3211250, 131072, 6, -3276785, 131072, 6, -3342320, 131072, 6, -3407855, 131072, 6, -3473390, 131072, 6, -3538925, 131072, 6, -3604460, 131072, 6, -3669995, 131072, 6, -3735530, 131072, 6, -3801065, 131072, 6, -3866600, 131072, 6, -3932135, 131072, 6, -3997670, 131072, 6, -4063205, 131072, 6, -4128740, 131072, 6, -4194275, 131072, 6, -4194274, 131072, 6, -4259809, 131072, 6, -4325344, 131072, 6, -4390879, 131072, 6, -4456414, 131072, 6, -4521949, 131072, 6, -4587484, 131072, 6, -4653019, 131072, 6, -4587482, 131072, 6, -4521946, 131072, 6, -4456409, 131072, 6, -4390873, 131072, 6, -4325336, 131072, 6, -4259800, 131072, 6, -4194263, 131072, 6, -4128726, 131072, 6, -4063190, 131072, 6, -3997653, 131072, 6, -3932117, 131072, 6, -3866580, 131072, 6, -3801044, 131072, 6, -3735507, 131072, 6, -3669970, 131072, 6, -3604434, 131072, 6, -3538897, 131072, 6, -3473361, 131072, 6, -3407824, 131072, 6, -3342288, 131072, 6, -3276751, 131072, 6, -3211215, 131072, 6, -3145678, 131072, 6, -3080141, 131072, 6, -3014605, 131072, 6, -2949068, 131072, 6, -2883532, 131072, 6, -2817995, 131072, 6, -2752459, 131072, 6, -2686922, 131072, 6, -2621385, 131072, 6, -2555849, 131072, 6, -2490312, 131072, 6, -2424776, 131072, 6, -2359239, 131072, 6, -2293703, 131072, 6, -2228166, 524288, 1610612739, -2162629, 131072, 6, -2097093, 131072, 6, -2031556, 131072, 6, -1966020, 131072, 6, -1900483, 131072, 6, -1834947, 131072, 6, -1769410, 131072, 6, -1703873, 131072, 6, -1638337, 131072, 6, -1572800, 131072, 6, -1507264, 131072, 6, -1441727, 131072, 6, -1376191, 131072, 6, -1310654, 131072, 6, -1245118, 524288, 1610612739, -1179581, 131072, 6, -1114044, 131072, 6, -1048508, 524288, 1610612739, -982971, 131072, 6, -917435, 131072, 6, -720825, 131072, 6, -655288, 131072, 6, -589752, 131072, 6, -524215, 131072, 6, -458679, 131072, 6, -393142, 131072, 6, -327606, 131072, 6, -262069, 131072, 6, -196532, 131072, 6, -130997, 131072, 6, -65462, 131072, 6, 73, 131072, 6, 65609, 131072, 6, 131144, 131072, 6, 196679, 131072, 6, 262214, 131072, 6, 327749, 131072, 6, 393284, 131072, 6, 458820, 131072, 6, 524355, 131072, 6, 589890, 131072, 6, 655425, 131072, 6, 655321, 131072, 6, 589785, 131072, 6, 524249, 131072, 6, 458713, 131072, 6, 393177, 131072, 6, 327641, 131072, 6, 262105, 131072, 6, 196569, 131072, 6, 131033, 131072, 6, 65497, 131072, 6, -39, 131072, 6, -65575, 131072, 6, -131111, 131072, 6, -196647, 131072, 6, -262183, 131072, 6, -327719, 131072, 6, -393255, 131072, 6, -458791, 131072, 6, -524327, 131072, 6, -589863, 131072, 6, -655399, 131072, 6, -720935, 131072, 6, -786471, 131072, 6, -852007, 131072, 6, -917543, 131072, 6, -983079, 131072, 6, -1048615, 131072, 6, -1114151, 131072, 6, -1179687, 131072, 6, -1245223, 131072, 6, -1310759, 131072, 6, -1310760, 131072, 6, -1245224, 131072, 6, -1179688, 131072, 6, -1114152, 131072, 6, -1048616, 131072, 6, -983080, 131072, 6, -917544, 131072, 6, -852008, 131072, 6, -786472, 131072, 6, -720936, 131072, 6, -655400, 131072, 6, -589864, 131072, 6, -524328, 131072, 6, -458792, 131072, 6, -393256, 131072, 6, -327720, 131072, 6, -262184, 131072, 6, -196648, 131072, 6, -131112, 131072, 6, -65576, 131072, 6, -40, 131072, 6, 65496, 131072, 6, 131032, 131072, 6, 196568, 131072, 6, 262104, 131072, 6, 327640, 131072, 6, 393176, 131072, 6, 458712, 131072, 6, 524248, 131072, 6, 589784, 131072, 6, 655320, 131072, 6, 655319, 131072, 6, 589783, 131072, 6, 524247, 131072, 6, 458711, 131072, 6, 393175, 131072, 6, 327639, 131072, 6, 262103, 131072, 6, 196567, 131072, 6, 131031, 131072, 6, 65495, 131072, 6, -41, 131072, 6, -65577, 131072, 6, -131113, 131072, 6, -196649, 131072, 6, -262185, 131072, 6, -327721, 131072, 6, -393257, 131072, 6, -458793, 131072, 6, -524329, 131072, 6, -589865, 131072, 6, -655401, 131072, 6, -720937, 131072, 6, -786473, 131072, 6, -852009, 131072, 6, -917545, 131072, 6, -983081, 131072, 6, -1048617, 131072, 6, -1114153, 131072, 6, -1179689, 131072, 6, -1245225, 131072, 6, -1310761, 131072, 6, 655343, 0, 2, 589808, 0, 2, 524273, 0, 2, 524274, 0, 2, 458739, 0, 2, 393204, 0, 2, 327669, 0, 2, 655358, 458752, 2, 589822, 458752, 2, 524286, 458752, 2, 458750, 458752, 2, 393214, 458752, 2, 327678, 458752, 2, 262142, 458752, 2, 196606, 458752, 2, 131070, 458752, 2, 65534, 458752, 2, -2, 458752, 2, -65538, 458752, 2, -131074, 458752, 2, -196610, 458752, 2, -262146, 458752, 2, -327682, 458752, 2, 655359, 458752, 2, 589824, 458752, 2, 589825, 458752, 2, 524289, 458752, 2, 458753, 458752, 2, 393217, 458752, 2, 327681, 458752, 2, 262145, 458752, 2, 196609, 458752, 2, 131073, 458752, 2, 65537, 458752, 2, 1, 458752, 2, -65535, 458752, 2, -131071, 458752, 2, -196607, 458752, 2, -262143, 458752, 2, -196605, 0, 6, -131068, 0, 6, -131067, 0, 6, -65530, 0, 6, -65529, 0, 6, 8, 0, 6, 65545, 0, 6, 65546, 0, 6, 131083, 0, 0, 65553, 0, 6, -131048, 196608, 7, -131042, 196608, 7, -327640, 196608, 7, 48, 196608, 7, -327622, 196608, 7, -393158, 196608, 7, -458694, 196608, 7, -524230, 196608, 7, -589766, 196608, 7, -655302, 196608, 7, -720838, 196608, 7, -786374, 196608, 7, -851910, 196608, 7, -917446, 196608, 7, -982982, 196608, 7, -1048518, 196608, 7, -1114054, 196608, 7, -1179590, 196608, 7, -1245126, 196608, 7, -1310662, 196608, 7, -1376198, 196608, 7, -1441734, 196608, 7, -1507270, 196608, 7, -1114062, 196608, 7, -1179598, 196608, 7, -1245134, 196608, 7, -1310670, 196608, 7, -1376206, 196608, 7, -1441742, 196608, 7, -1507278, 196608, 7, -1572820, 327680, 0, -1834978, 327680, 0, -1572828, 327680, 0, -1638364, 327680, 0, -1703900, 327680, 0, -1769436, 327680, 0, -1769447, 327680, 0, -1769455, 327680, 0, -1834991, 327680, 0, -1900527, 327680, 0, -1966063, 327680, 0, -2031599, 327680, 0, -2097135, 327680, 0, -2162671, 327680, 0, -2228207, 327680, 0, -2293743, 327680, 0, -2359279, 327680, 0, -2424815, 327680, 0, -2490351, 327680, 0, -2097129, 327680, 0, -2162665, 327680, 0, -2228201, 327680, 0, -2293737, 327680, 0, -2359273, 327680, 0, -2490337, 262144, 0, -2293725, 262144, 0, -2359258, 327680, 0, -2424794, 327680, 0, -2490330, 327680, 0, -2555866, 327680, 0, -2621402, 327680, 0, -2686938, 327680, 0, -2752474, 327680, 0, -2818010, 327680, 0, -2883546, 327680, 0, -2818018, 327680, 0, -2883554, 327680, 0, -524301, 0, 0, -589836, 327680, 1, -589835, 327680, 1, -655370, 0, 0, -720905, 0, 0, -720904, 0, 0, -786439, 0, 0, -851974, 0, 0, -851973, 0, 0, -917508, 0, 0, -983043, 0, 0, -983042, 0, 0, -1048577, 0, 0, -1179648, 0, 0, -1245183, 0, 0, -1245182, 0, 0, -1310717, 0, 0, -1376252, 0, 0, -1376251, 0, 0, -1441786, 0, 0, -1507321, 0, 0, -1507320, 0, 0, -1572855, 0, 0, -1245216, 0, 0, -1179679, 0, 0, -1114143, 0, 0, -1048606, 0, 0, -983069, 0, 0, -917533, 0, 0, -851996, 0, 0, -786459, 0, 0, -720922, 0, 0, -655386, 0, 0, -589849, 0, 0, -524312, 0, 0, -458776, 0, 0, -393239, 0, 0, -1572883, 131072, 6, -1507348, 131072, 6, -1441813, 131072, 6, -1376277, 131072, 6, -1310742, 131072, 6, -1245207, 131072, 6, -1179672, 0, 0, -1114136, 131072, 6, -1048601, 0, 0, -983066, 0, 0, -917531, 131072, 6, -851995, 131072, 6, -786460, 131072, 6, -720925, 131072, 6, -655390, 131072, 6, -589854, 131072, 6, -524319, 131072, 6, -458784, 131072, 6, 589780, 131072, 6, 524243, 131072, 6, 458707, 131072, 6, 393170, 131072, 6, 327634, 131072, 6, 262097, 131072, 6, 196561, 131072, 6, 131024, 131072, 6, 65488, 131072, 6, -49, 131072, 6, -65586, 131072, 6, -131122, 131072, 6, -196659, 131072, 6, -262195, 131072, 6, -327732, 131072, 6, -393268, 131072, 6, -1245226, 131072, 6, -1179690, 131072, 6, -1114155, 131072, 6, -1048619, 131072, 6, -983084, 131072, 6, -917548, 131072, 6, -852013, 131072, 6, -786477, 131072, 6, -720942, 131072, 6, -655406, 131072, 6, -589871, 131072, 6, -524335, 131072, 6, -458800, 131072, 6, -393264, 131072, 6, -327729, 131072, 6, -262193, 131072, 6, -196658, 131072, 6, -65587, 131072, 6, -51, 131072, 6, 65484, 131072, 6, 131020, 131072, 6, 196555, 131072, 6, 262091, 131072, 6, 327626, 131072, 6, 393162, 131072, 6, 458697, 131072, 6, 524233, 131072, 6, 589768, 131072, 6, 655304, 131072, 6, 786375, 131072, 6, -917485, 0, 0, -851948, 0, 0, -851947, 0, 0, -786410, 0, 0, -720873, 0, 0, -720872, 0, 0, -655335, 0, 0, -720870, 0, 0, -786405, 0, 0, -851940, 0, 0, -917475, 0, 0, -983010, 0, 0, -1048545, 0, 0, -1048544, 0, 0, -1048543, 0, 0, -1048542, 0, 0, -196629, 0, 0, -131094, 0, 0, -65559, 0, 0, -24, 0, 0, -25, 0, 0, -26, 0, 0, -27, 0, 0, -28, 0, 0, -29, 0, 0, -30, 0, 0, -65567, 0, 0, -131102, 0, 0, -196637, 0, 0, -262172, 0, 0, -327707, 0, 0, -393243, 0, 0, -393242, 0, 0, -327705, 0, 0, -327704, 0, 0, -262167, 0, 0, -262166, 0, 0, -196628, 0, 0, 393181, 131072, 6, 458716, 131072, 6, 458718, 131072, 6, 524255, 131072, 6, 524253, 131072, 6, 458717, 131072, 6, 327645, 131072, 6, 262109, 131072, 6, 196572, 131072, 6, 131036, 131072, 6, 65500, 131072, 6, -36, 131072, 6, -65572, 131072, 6, -131108, 131072, 6, -196644, 131072, 6, -262180, 131072, 6, -327717, 131072, 6, -393253, 131072, 6, -458789, 131072, 6, -524325, 131072, 6, 196577, 0, 0, 196578, 0, 0, 196579, 0, 0, 196580, 0, 0, 262117, 0, 0, 262118, 0, 0, 262119, 0, 0, 262120, 0, 0, -131088, 0, 0, -131087, 0, 0, -65550, 0, 0, -65549, 0, 0, -12, 0, 0, -196618, 327680, 0, -131083, 0, 0, -131084, 327680, 0, -15, 0, 0, -917494, 0, 0, -851957, 0, 0, -786420, 0, 0, -720883, 0, 0, -655346, 0, 0, -589809, 0, 0, -589810, 0, 0, -589811, 0, 0, -589812, 0, 0, -589813, 0, 0, -655350, 0, 0, -655351, 0, 0, -655352, 0, 0, -655353, 0, 0, -1441778, 0, 0, -1441777, 0, 0, -1441776, 0, 0, -1441775, 0, 0, -1441774, 0, 0, -1441773, 0, 0, -1441772, 0, 0, -1376235, 0, 0, -1376234, 0, 0, -1376233, 0, 0, -1376232, 0, 0, -1376231, 0, 0, -1376230, 0, 0, -1310697, 0, 0, -1310698, 0, 0, -1310699, 0, 0, -1310700, 0, 0, -1245165, 0, 0, -1245166, 0, 0, -1245167, 0, 0, -1245168, 0, 0, -1179633, 0, 0, -1179634, 0, 0, -1245170, 0, 0, -1310706, 0, 0, -1376242, 0, 0, -1441779, 0, 0, -1507315, 0, 0, -851928, 0, 0, -786391, 0, 0, -786390, 0, 0, -720853, 0, 0, -655316, 0, 0, -720852, 0, 0, -786389, 0, 0, -851925, 0, 0, -917462, 0, 0, -982998, 0, 0, -1048535, 0, 0, -1114071, 0, 0, -1179608, 0, 0, -3801061, 131072, 6, -3801060, 131072, 6, -3801059, 131072, 6, -3801058, 131072, 6, -3801057, 131072, 6, -3801056, 131072, 6, -3801055, 131072, 6, -3801054, 327680, 0, -3801051, 131072, 6, -3801050, 131072, 6, -3801049, 131072, 6, -3801048, 131072, 6, -3801047, 131072, 6, -3801046, 131072, 6, -3801045, 131072, 6, -3801064, 131072, 6, -3801063, 131072, 6, -3735526, 131072, 6, -3735525, 131072, 6, -3997661, 131072, 6, -4063197, 131072, 6, -4128733, 131072, 6, -4063198, 131072, 6, -3997663, 131072, 6, -4063199, 131072, 6, -4128734, 131072, 6, 393237, 0, 0, 393238, 0, 0, 393239, 0, 0, 327704, 0, 0, 327705, 0, 0, 327706, 0, 0, 327707, 0, 0, 327708, 0, 0, 327709, 0, 0, 262174, 0, 0, 262175, 0, 0, 262176, 0, 0, 262177, 0, 0, 262178, 0, 0, 196643, 0, 0, 196644, 0, 0, 196645, 0, 0, 196642, 0, 0, 196641, 0, 0, 196640, 0, 0, 196639, 0, 0, 196638, 0, 0, 196637, 0, 0, 196636, 0, 0, 196635, 0, 0, 196634, 0, 0, 196633, 0, 0, 196632, 0, 0, 196631, 0, 0, 196630, 0, 0, 196629, 0, 0, 196628, 0, 0, 58, 0, 0, 59, 0, 0, 65596, 0, 0, 65597, 0, 0, 65598, 0, 0, 131135, 0, 0, 131136, 0, 0, 131137, 0, 0, 196674, 0, 0, 196675, 0, 0, -327610, 0, 0, -262074, 0, 0, -196539, 0, 0, -131003, 0, 0, -65468, 0, 0, 68, 0, 0, 65604, 0, 0, 131139, 0, 0, 262210, 0, 0, 327746, 0, 0, -10027134, 0, 0, -9961599, 0, 0, -9896063, 0, 0, -9830528, 0, 0, -9764992, 0, 0, -9699457, 0, 0, -9633922, 0, 0, -9568386, 0, 0, -9502851, 0, 0, -9437316, 0, 0, -9371780, 0, 0, -9306245, 0, 0, -9240709, 0, 0, -9175174, 0, 0, -9109639, 0, 0, -9044103, 0, 0, -8978568, 0, 0, -8913033, 0, 0, -8847497, 0, 0, -8781962, 0, 0, -8716426, 0, 0, -8650891, 0, 0, -8585356, 0, 0, -8519820, 0, 0, -8454285, 0, 0, -8388749, 0, 0, -8323214, 0, 0, -8257679, 0, 0, -8192143, 0, 0, -8126608, 0, 0, -8061073, 0, 0, -7995537, 0, 0, -7930002, 0, 0, -7864466, 0, 0, -7798931, 0, 0, -7733396, 0, 0, -7667860, 0, 0, -7602325, 0, 0, -7536789, 0, 0, -7471254, 0, 0, -7405719, 0, 0, -7340183, 0, 0, -7274648, 0, 0, -7209113, 0, 0, -7143577, 0, 0, -7078042, 0, 0, -7012506, 0, 0, -6946971, 0, 0, -6881436, 0, 0, -6815900, 0, 0, -6750365, 0, 0, -6684830, 0, 0, -6619294, 0, 0, -6553759, 0, 0, -6488223, 0, 0, -6422688, 0, 0, -9699452, 0, 0, -9633916, 0, 0, -9568379, 0, 0, -9502843, 0, 0, -9437306, 0, 0, -9371770, 0, 0, -9306234, 0, 0, -9240697, 0, 0, -9175161, 0, 0, -9109624, 0, 0, -9044088, 0, 0, -8978551, 0, 0, -8913015, 0, 0, -8847479, 0, 0, -8781942, 0, 0, -8716406, 0, 0, -8650869, 0, 0, -8585333, 0, 0, -8519797, 0, 0, -8454260, 0, 0, -8388724, 0, 0, -8323187, 0, 0, -8257651, 0, 0, -8192115, 0, 0, -8126578, 0, 0, -8061042, 0, 0, -7995505, 0, 0, -7929969, 0, 0, -7864433, 0, 0, -7798896, 0, 0, -7733360, 0, 0, -7667823, 0, 0, -7602287, 0, 0, -7536750, 0, 0, -7471214, 0, 0, -7405678, 0, 0, -7340141, 0, 0, -7274605, 0, 0, -7209068, 0, 0, -7143532, 0, 0, -7077996, 0, 0, -7012459, 0, 0, -6946923, 0, 0, -6881386, 0, 0, -6815850, 0, 0, -6750314, 0, 0, -6684777, 0, 0, -6619241, 0, 0, -6553704, 0, 0, -6488168, 0, 0, -6422632, 0, 0, -6357095, 0, 0, -6291559, 0, 0, -6226022, 0, 0, -6160486, 0, 0, -6094949, 0, 0, -6029413, 0, 0, -5963877, 0, 0, -5898340, 0, 0, -5832804, 0, 0, -5767267, 0, 0, -5701731, 0, 0, -5832802, 0, 0, -5898338, 0, 0, -5963873, 0, 0, -6029409, 0, 0, -6094944, 0, 0, -6160480, 0, 0, -6226015, 0, 0, -6291551, 0, 0, -6357086, 0, 0, -6422622, 0, 0, -6488158, 0, 0, -6553693, 0, 0, -6619229, 0, 0, -6684764, 0, 0, -6750300, 0, 0, -6815835, 0, 0, -6881371, 0, 0, -6946906, 0, 0, -7012442, 0, 0, -7077977, 0, 0, -7143513, 0, 0, -7209049, 0, 0, -7274584, 0, 0, -7340120, 0, 0, -7405655, 0, 0, -7471191, 0, 0, -7536726, 0, 0, -7602262, 0, 0, -7667797, 0, 0, -7733333, 0, 0, -7798868, 0, 0, -7864404, 0, 0, -7929940, 0, 0, -7995475, 0, 0, -8061011, 0, 0, -8126546, 0, 0, -8192082, 0, 0, -8257617, 0, 0, -8323153, 0, 0, -8388688, 0, 0, -8454224, 0, 0, -8519759, 0, 0, -8585295, 0, 0, -8650831, 0, 0, -8716366, 0, 0, -8781902, 0, 0, -8847437, 0, 0, -8912973, 0, 0, -8978508, 0, 0, -9044044, 0, 0, -9109579, 0, 0, -9175115, 0, 0, -9240650, 0, 0, -9306186, 0, 0, -9371722, 0, 0, -9437257, 0, 0, -9502793, 0, 0, -9568328, 0, 0, -9633864, 0, 0, -9699399, 0, 0, -9764935, 0, 0, -9830470, 0, 0, -9896006, 0, 0, -9961541, 0, 0, -10027077, 0, 0, -9240615, 0, 0, -9240616, 0, 0, -9240617, 0, 0, -9240618, 0, 0, -9240619, 0, 0, -9240620, 0, 0, -9240621, 0, 0, -9240622, 0, 0, -9240623, 0, 0, -9240624, 0, 0, -9306161, 0, 0, -9306162, 0, 0, -9306163, 0, 0, -9306164, 0, 0, -9306165, 0, 0, -9306166, 0, 0, -9306167, 0, 0, -9306168, 0, 0, -9306169, 0, 0, -9306170, 0, 0, -9240634, 0, 0, -9175098, 0, 0, -9109562, 0, 0, -9044026, 0, 0, -8978490, 0, 0, -8912954, 0, 0, -8847418, 0, 0, -8781882, 0, 0, -8716345, 0, 0, -8650809, 0, 0, -8585273, 0, 0, -8519737, 0, 0, -8454201, 0, 0, -8388665, 0, 0, -8323129, 0, 0, -8257593, 0, 0, -8192057, 0, 0, -8192056, 0, 0, -8192055, 0, 0, -8192054, 0, 0, -8192053, 0, 0, -8192052, 0, 0, -8192051, 0, 0, -8192050, 0, 0, -8192049, 0, 0, -8192048, 0, 0, -8192047, 0, 0, -8192046, 0, 0, -8192045, 0, 0, -8126508, 0, 0, -8126507, 0, 0, -8126506, 0, 0, -8126505, 0, 0, -8126504, 0, 0, -8126503, 0, 0, -8126502, 0, 0, -8126501, 0, 0, -8126500, 0, 0, -8126499, 0, 0, -8126498, 0, 0, -8126497, 0, 0, -8192033, 0, 0, -8257569, 0, 0, -8323106, 0, 0, -8388642, 0, 0, -8454178, 0, 0, -8519714, 0, 0, -8585250, 0, 0, -8650786, 0, 0, -8716323, 0, 0, -8781859, 0, 0, -8847395, 0, 0, -8912931, 0, 0, -8978467, 0, 0, -9044003, 0, 0, -9109540, 0, 0, -9175076, 0, 0, -9240612, 0, 0, -2228218, 0, 0, -2162683, 0, 0, -2097148, 0, 0, -2031613, 0, 0, -1966078, 0, 0, -1966080, 0, 0, -1900543, 0, 0, -1835007, 0, 0, -1769470, 0, 0, -1703934, 0, 0, -1638397, 0, 0, -1703933, 0, 0, -1769468, 0, 0, -1835004, 0, 0, -1900539, 0, 0, -1966075, 0, 0, -2031610, 0, 0, -2097146, 0, 0, -2162639, 458752, 2, -2097103, 458752, 2, -2031567, 458752, 2, -1966031, 458752, 2, -1966030, 0, 0, -1966029, 0, 0, -1966028, 0, 0, -1966027, 0, 0, -1966026, 0, 0, -1966025, 458752, 2, -2031561, 458752, 2, -2097097, 458752, 2, -2162633, 458752, 2, -2162634, 458752, 2, -2162635, 458752, 2, -2162636, 458752, 2, -2162637, 458752, 2, -2162638, 458752, 2, 655322, 524288, 3, 655323, 524288, 3, 655324, 524288, 3, 655325, 524288, 3, 655326, 524288, 3, 655327, 524288, 3, 655328, 524288, 3, 655329, 524288, 3, 655330, 524288, 3, 655331, 524288, 3, 655332, 524288, 3, 655333, 524288, 3, 655334, 524288, 3, 655335, 524288, 3, 655336, 524288, 3, 655337, 524288, 3, 655338, 524288, 3, 655339, 524288, 3, 655344, 524288, 3, 655345, 524288, 3, 655346, 524288, 3, 655347, 524288, 3, 655348, 524288, 3, 655349, 524288, 3, 655350, 524288, 3, 655351, 524288, 3, 655352, 524288, 3, 655353, 524288, 3, 655354, 524288, 3, 655355, 524288, 3, 655356, 524288, 3, 655357, 524288, 3, 589823, 524288, 3, 524288, 524288, 3, 589826, 524288, 1342177283, 524290, 524288, 1342177283, 458754, 524288, 1342177283, 393218, 524288, 1342177283, 327682, 524288, 1342177283, 262146, 524288, 1342177283, 196610, 524288, 1342177283, 131074, 524288, 1342177283, 65538, 524288, 1342177283, 2, 524288, 1342177283, -65534, 524288, 1342177283, 589832, 524288, 3, 589833, 524288, 3, 589834, 524288, 3, 589835, 524288, 3, 589831, 524288, 3, 589827, 524288, 3, 589828, 524288, 3, 589829, 524288, 3, 589830, 524288, 3, 589836, 524288, 3, 589837, 524288, 3, 589838, 524288, 3, 589839, 524288, 3, 589840, 524288, 3, 589841, 524288, 3, 589842, 524288, 3, 589843, 524288, 3, 589844, 524288, 3, 589845, 524288, 3, 589846, 524288, 3, 589847, 524288, 3, 589848, 524288, 3, 589849, 524288, 3, 589850, 524288, 3, 589851, 524288, 3, 589852, 524288, 3, 589853, 524288, 3, 589854, 524288, 3, 589855, 524288, 3, 589856, 524288, 3, 589857, 524288, 3, 589858, 524288, 3, 589859, 524288, 3, 589860, 524288, 3, 589861, 524288, 3, 589862, 524288, 3, 589863, 524288, 3, 589864, 524288, 3, 589865, 524288, 3, 589866, 524288, 3, 589867, 524288, 3, 589868, 524288, 3, 589869, 524288, 3, 589870, 524288, 3, 589871, 524288, 3, 589872, 524288, 3, 589873, 524288, 3, 589874, 524288, 3, 589875, 524288, 3, 589876, 524288, 3, 589877, 524288, 3, 589878, 524288, 3, 589879, 524288, 3, 589880, 524288, 3, 589881, 524288, 3, 589882, 524288, 3, 589883, 524288, 3, 589884, 524288, 3, 589885, 524288, 3, 589886, 524288, 3, 589887, 524288, 3, 589888, 524288, 3, 589889, 524288, 3, 524354, 524288, 3, 458819, 524288, 3, 327748, 524288, 3, 262213, 524288, 3, 196678, 524288, 3, 131143, 524288, 3, 65608, 524288, 3, -65463, 524288, 3, 72, 131072, 6, -130998, 524288, 3, -196533, 524288, 3, -262068, 131072, 6, -327605, 131072, 6, -262070, 524288, 1610612739, -327607, 524288, 1610612739, -393143, 524288, 1610612739, -458680, 524288, 1610612739, -524216, 524288, 1610612739, -589753, 524288, 1610612739, -655289, 524288, 1610612739, -720826, 524288, 1610612739, -917436, 524288, 1610612739, -982972, 524288, 1610612739, -1114045, 524288, 1610612739, -1179582, 524288, 1610612739, -1310655, 524288, 1610612739, -1376192, 524288, 1610612739, -1441728, 524288, 1610612739, -1507265, 524288, 1610612739, -1572801, 524288, 1610612739, -1638338, 524288, 1610612739, -1703874, 524288, 1610612739, -1769411, 524288, 1610612739, -1834948, 524288, 1610612739, -1900484, 524288, 1610612739, -1966021, 524288, 1610612739, -2031557, 524288, 1610612739, -2162630, 524288, 1610612739, -2097094, 524288, 1610612739, -2359240, 524288, 1610612739, -2293704, 524288, 1610612739, -2424777, 524288, 1610612739, -2490313, 524288, 1610612739, -2621386, 524288, 1610612739, -2555850, 524288, 1610612739, -2686923, 524288, 1610612739, -2752460, 524288, 1610612739, -2817996, 524288, 1610612739, -2883533, 524288, 1610612739, -2949069, 524288, 1610612739, -3014606, 524288, 1610612739, -3080142, 524288, 1610612739, -3145679, 524288, 1610612739, -3211216, 524288, 1610612739, -3276752, 524288, 1610612739, -3342289, 524288, 1610612739, -3407825, 524288, 1610612739, -3473362, 524288, 1610612739, -3538898, 131072, 6, -3604435, 524288, 1610612739, -3669971, 131072, 6, -3735508, 131072, 6, -3735509, 131072, 6, -3735510, 131072, 6, -3735511, 131072, 6, -3735512, 131072, 6, -3735513, 131072, 6, -3735514, 131072, 6, -3735515, 131072, 6, -3735518, 131072, 6, -3735519, 131072, 6, -3735520, 131072, 6, -3735521, 131072, 6, -3735522, 131072, 6, -3735523, 131072, 6, -3735524, 131072, 6, -3669989, 524288, 805306371, -3669990, 524288, 805306371, -3735527, 131072, 6, -3735528, 131072, 6, -3735529, 131072, 6, -3866597, 0, 1, -3866591, 131072, 1, -3866584, 131072, 1, -4194270, 131072, 6, -3669994, 524288, 805306371, -3604459, 524288, 805306371, -3538924, 524288, 805306371, -3473389, 524288, 805306371, -3407854, 524288, 805306371, -3342319, 524288, 805306371, -3276784, 524288, 805306371, -3211249, 524288, 805306371, -3145714, 524288, 805306371, -3145715, 524288, 805306371, -3080180, 524288, 805306371, -3014645, 524288, 805306371, -2949110, 524288, 805306371, -2883575, 524288, 805306371, -2818040, 524288, 805306371, -2752505, 524288, 805306371, -2686970, 524288, 805306371, -2621435, 524288, 805306371, -2555900, 524288, 805306371, -2490365, 524288, 805306371, -2424830, 524288, 805306371, -2359295, 524288, 805306371, -2293760, 524288, 805306371, -2162689, 524288, 805306371, -2097155, 524288, 805306371, -2031620, 524288, 805306371, -1966085, 524288, 805306371, -1900550, 524288, 805306371, -1835015, 524288, 805306371, -1769480, 524288, 805306371, -1703945, 524288, 805306371, -1703946, 524288, 805306371, -1703947, 524288, 805306371, -1703948, 524288, 805306371, -1638413, 524288, 805306371, -1638414, 524288, 805306371, -1638415, 524288, 805306371, -1638417, 524288, 805306371, -1638416, 524288, 805306371, -1572882, 524288, 805306371, -1572884, 524288, 805306371, -1572885, 524288, 805306371, -1572886, 524288, 805306371, -1507351, 524288, 805306371, -1507352, 524288, 805306371, -1507354, 524288, 805306371, -1507353, 524288, 805306371, -1507355, 524288, 805306371, -1441820, 524288, 805306371, -1441821, 524288, 805306371, -1441822, 524288, 805306371, -1441823, 524288, 805306371, -1441824, 524288, 805306371, -1441825, 524288, 805306371, -1376290, 524288, 805306371, -1376291, 524288, 805306371, -1376292, 524288, 805306371, -1376293, 524288, 805306371, -1376294, 524288, 1342177283, -1310758, 524288, 1342177283, -1114150, 524288, 1342177283, -1179686, 524288, 1342177283, -1245222, 524288, 1342177283, -1048614, 524288, 1342177283, -983078, 524288, 1342177283, -917542, 524288, 1342177283, -852006, 524288, 1342177283, -786470, 524288, 1342177283, -720934, 524288, 1342177283, -655398, 524288, 1342177283, -589862, 524288, 1342177283, -524326, 524288, 1342177283, -458790, 524288, 1342177283, -393254, 524288, 1342177283, -327718, 524288, 1342177283, -262182, 524288, 1342177283, -196646, 524288, 1342177283, -131110, 524288, 1342177283, -65574, 524288, 1342177283, -38, 524288, 1342177283, 65498, 524288, 1342177283, 131034, 524288, 1342177283, 196570, 524288, 1342177283, 262106, 524288, 1342177283, 327642, 524288, 1342177283, 393178, 524288, 1342177283, 458714, 524288, 1342177283, 524250, 524288, 1342177283, 589786, 524288, 1342177283, 131087, 0, 0, 19, 0, 6, -65515, 0, 6, -131046, 196608, 7, -131045, 0, 0, -131044, 196608, 7, -196575, 196608, 7, -262108, 196608, 7, -196566, 196608, 7, -65492, 196608, 7, 46, 196608, 7, -131018, 0, 0, -327623, 196608, 7, -1507271, 524288, 1610612739, -982983, 524288, 1610612739, -1310663, 524288, 1610612739, -655303, 524288, 1610612739, -524231, 524288, 1610612739, -1179597, 524288, 1342177283, -1376205, 524288, 1342177283, -2097130, 327680, 0, -2359274, 327680, 0, -2424795, 262144, 0, -2752475, 524288, 1610612739, -3145696, 327680, 0, -3211231, 327680, 0, -3145694, 327680, 0, -2359261, 262144, 0, 131086, 0, 6, -196574, 0, 0, -262106, 0, 0, -131040, 0, 0, -131029, 0, 0, 45, 0, 0, -65486, 196608, 7, -131020, 196608, 7, -196554, 196608, 7, -262088, 196608, 7, -1703904, 327680, 0, -1769450, 327680, 0, -1769445, 327680, 0, -1900524, 327680, 0, -2424806, 262144, 0, -2490339, 262144, 0, -3014622, 327680, 0, -2031565, 262144, 1, -2031564, 524288, 3, -2031563, 262144, 1, -2031562, 524288, 3, 262135, 0, 2, 196601, 0, 2, 131067, 0, 2, -4, 458752, 2, -65540, 458752, 2, -65543, 458752, 2, -7, 458752, 2, -131079, 458752, 2, -131076, 458752, 2, -196615, 458752, 2, -262151, 458752, 2, -196612, 458752, 2, -1048526, 196608, 7, -982990, 196608, 7, -917454, 196608, 7, -786382, 196608, 7, -851918, 196608, 7, -720846, 196608, 7, -655310, 196608, 7, -589774, 196608, 7, 131084, 0, 6, 131085, 0, 0, -196624, 327680, 0, -131085, 0, 0, -131086, 327680, 0, -65546, 0, 0, -9, 0, 0, -8, 0, 0, -262161, 327680, 0, -393236, 0, 0, -458772, 0, 0, -524308, 0, 0, -524306, 0, 0, -458770, 0, 0, -589842, 0, 0, -327700, 0, 0, -262163, 0, 0, -655383, 0, 0, -851992, 327680, 1, -917528, 327680, 1, -851989, 327680, 1, -983061, 327680, 1, -917525, 327680, 1, -917530, 327680, 1, -1966037, 262144, 0, -1966040, 262144, 0, -1966034, 262144, 0, -1703954, 131072, 6, -4653018, 131072, 6, -4390872, 131072, 6, -4259799, 131072, 6, -393141, 131072, 6, -458678, 131072, 6, -524214, 131072, 6, -589751, 131072, 6, -720824, 131072, 6, -786361, 131072, 6, -917434, 131072, 6, -1048507, 131072, 6, -1245117, 131072, 6, -1834946, 131072, 6, -1966019, 131072, 6, -2097092, 131072, 6, -2228165, 131072, 6, -2293702, 131072, 6, -3211214, 131072, 6, -2424775, 131072, 6, -3801062, 131072, 6, -3866596, 131072, 1, -3866595, 131072, 1, -3866594, 131072, 1, -3866593, 131072, 1, -3866592, 131072, 1, -3866590, 327680, 0, -3866587, 131072, 1, -3866586, 131072, 1, -3866585, 131072, 1, -3866583, 131072, 1, -3866582, 131072, 1, -3866581, 131072, 1, -3866599, 65536, 1, -3866598, 0, 1, 524232, 131072, 6, 458698, 131072, 6, 327627, 131072, 6, 131019, 131072, 6, -52, 131072, 6, -65585, 131072, 6, -48, 131072, 6, 131025, 131072, 6, 262098, 131072, 6, 524244, 131072, 6, -327728, 131072, 6, -524336, 131072, 6, -589870, 131072, 6, -720941, 131072, 6, -852012, 131072, 6, -1048620, 131072, 6, -1179691, 131072, 6, -3669993, 524288, 805306371, -3669992, 524288, 805306371, -3669991, 524288, 805306371, -3669988, 524288, 805306371, -3669987, 524288, 805306371, -3669986, 524288, 805306371, -3669985, 524288, 805306371, -3669984, 524288, 805306371, -3669983, 524288, 805306371, -3669979, 524288, 805306371, -3669978, 524288, 805306371, -3669977, 524288, 805306371, -3669976, 524288, 805306371, -3669975, 524288, 805306371, -3669974, 524288, 805306371, -3669973, 524288, 805306371, -3669972, 524288, 805306371, -1179671, 131072, 6, -1769424, 262144, 0, -1769420, 262144, 0, -1834958, 262144, 0, 27, 0, 0, -10, 0, 0, -11, 0, 0, -13, 0, 0, -14, 0, 0, -16, 0, 0, -17, 0, 0, -18, 0, 0, -19, 0, 0, -327699, 0, 0, -393235, 0, 0, -851994, 327680, 1, -786451, 327680, 1, -786450, 327680, 1, -720913, 327680, 1, -720912, 327680, 1, -720911, 327680, 1, -655374, 327680, 1, -655373, 327680, 1, -458761, 327680, 1, -393225, 327680, 1, -458759, 327680, 1, -458758, 327680, 1, -131089, 0, 0, -589837, 0, 0, -1703932, 0, 0, -655348, 262144, 0, -917461, 0, 0, -6684829, 0, 0, -6881435, 0, 0, -7078041, 0, 0, -7209112, 0, 0, -7274647, 0, 0, -7405718, 0, 0, -7471253, 0, 0, -7536788, 0, 0, -7602324, 0, 0, -7667859, 0, 0, -7733395, 0, 0, -7798930, 0, 0, -7864465, 0, 0, -7930001, 0, 0, -7995536, 0, 0, -8061072, 0, 0, -8126607, 0, 0, -8257678, 0, 0, -8323213, 0, 0, -8454284, 0, 0, -8585355, 0, 0, -9240710, 0, 0, -9568387, 0, 0, -9764993, 0, 0, -9896064, 0, 0, -9830526, 0, 0, -9764989, 0, 0, -9502842, 0, 0, -9437305, 0, 0, -9240698, 0, 0, -9109625, 0, 0, -8978552, 0, 0, -8781943, 0, 0, -8650870, 0, 0, -8454261, 0, 0, -8323188, 0, 0, -7995506, 0, 0, -7209069, 0, 0, -7077995, 0, 0, -6750313, 0, 0, -6094950, 0, 0, -6488157, 0, 0, -6619228, 0, 0, -7209048, 0, 0, -7340119, 0, 0, -7471190, 0, 0, -7929939, 0, 0, -8061010, 0, 0, -8192081, 0, 0, -8323152, 0, 0, -8650830, 0, 0, -8781901, 0, 0, -9306160, 0, 0, -9240613, 0, 0, -9240614, 0, 0, -9044004, 0, 0, -8192058, 0, 0, -7995476, 0, 0, -6094948, 0, 0, -8716405, 0, 0, -7143315, 131072, 6, -7077778, 131072, 6, -7012242, 131072, 6, -6946705, 131072, 6, -6881169, 131072, 6, -6815632, 131072, 6, -6750096, 131072, 6, -6684559, 131072, 6, -6619023, 131072, 6, -6553486, 131072, 6, -6487950, 131072, 6, -6422413, 131072, 6, -6487948, 131072, 6, -6553483, 131072, 6, -6619018, 131072, 6, -6684553, 131072, 6, -6750088, 131072, 6, -6750087, 131072, 6, -6815622, 131072, 6, -6881157, 131072, 6, -6946692, 131072, 6, -7012227, 131072, 6, -7077762, 131072, 6, -7077763, 131072, 6, -7077764, 131072, 6, -7077765, 131072, 6, -7077766, 131072, 6, -7077767, 131072, 6, -7077768, 131072, 6, -7077769, 131072, 6, -7077770, 131072, 6, -7143307, 131072, 6, -7143308, 131072, 6, -7143309, 131072, 6, -7143310, 131072, 6, -7143311, 131072, 6, -7143312, 131072, 6, -7143313, 131072, 6, -7143314, 131072, 6, -6225794, 131072, 6, -6160257, 131072, 6, -6094720, 131072, 6, -6029184, 131072, 6, -5963647, 131072, 6, -5898110, 131072, 6, -5832573, 131072, 6, -5767036, 131072, 6, -5701500, 131072, 6, -5635963, 131072, 6, -5570426, 131072, 6, -5504889, 131072, 6, -5439353, 131072, 6, -5373816, 131072, 6, -5308279, 131072, 6, -5242742, 131072, 6, -5177205, 131072, 6, -5111669, 131072, 6, -5046132, 131072, 6, -4980595, 131072, 6, -4915058, 131072, 6, -4849521, 131072, 6, -4783985, 131072, 6, -4718448, 131072, 6, -4652911, 131072, 6, -4587374, 131072, 6, -4521838, 131072, 6, -4456301, 131072, 6, -4390764, 131072, 6, -4325227, 131072, 6, -4259690, 131072, 6, -4194154, 131072, 6, -4128617, 131072, 6, -4063080, 131072, 6, -4128615, 131072, 6, -4194150, 131072, 6, -4259686, 131072, 6, -4325221, 131072, 6, -4390756, 131072, 6, -4456291, 131072, 6, -4521826, 131072, 6, -4587361, 131072, 6, -4652897, 131072, 6, -4718432, 131072, 6, -4783967, 131072, 6, -4849502, 131072, 6, -4915037, 131072, 6, -4980573, 131072, 6, -5046108, 131072, 6, -5111643, 131072, 6, -5177178, 131072, 6, -5242713, 131072, 6, -5308248, 131072, 6, -5373784, 131072, 6, -5439319, 131072, 6, -5504854, 131072, 6, -5570389, 131072, 6, -5635924, 131072, 6, -5701459, 131072, 6, -5766995, 131072, 6, -5832530, 131072, 6, -5898065, 131072, 6, -5832528, 131072, 6, -5832527, 131072, 6, -5766990, 131072, 6, -5701453, 131072, 6, -5635916, 131072, 6, -5635915, 131072, 6, -5570378, 131072, 6, -5504841, 131072, 6, -5439304, 131072, 6, -5439303, 131072, 6, -5373766, 131072, 6, -5308229, 131072, 6, -5242692, 131072, 6, -5242691, 131072, 6, -5177154, 131072, 6, -5111617, 131072, 6, -5046081, 131072, 6, -4980546, 131072, 6, -4915010, 131072, 6, -4849475, 131072, 6, -4783939, 131072, 6, -4718403, 131072, 6, -4652868, 131072, 6, -4587332, 131072, 6, -4521797, 131072, 6, -4456261, 131072, 6, -4390725, 131072, 6, -4325190, 131072, 6, -4259654, 131072, 6, -4194119, 131072, 6, -4128583, 131072, 6, -4128584, 131072, 6, -4128585, 131072, 6, -4128586, 131072, 6, -4128587, 131072, 6, -4128588, 131072, 6, -4128589, 131072, 6, -4063054, 131072, 6, -4063055, 131072, 6, -4063056, 131072, 6, -4063057, 131072, 6, -4063058, 131072, 6, -4063059, 131072, 6, -4063060, 131072, 6, -3997525, 131072, 6, -3931990, 131072, 6, -3866455, 131072, 6, -3800920, 131072, 6, -3735385, 131072, 6, -3669850, 131072, 6, -3604315, 131072, 6, -3538780, 131072, 6, -3604317, 131072, 6, -3604318, 131072, 6, -3669855, 131072, 6, -3735392, 131072, 6, -3735393, 131072, 6, -3800930, 131072, 6, -3866467, 131072, 6, -3866468, 131072, 6, -3932005, 131072, 6, -3866470, 131072, 6, -3800935, 131072, 6, -3735399, 131072, 6, -3669864, 131072, 6, -3604329, 131072, 6, -3538794, 131072, 6, -3538795, 131072, 6, -3604332, 131072, 6, -3669868, 131072, 6, -3735405, 131072, 6, -3800941, 131072, 6, -3866478, 131072, 6, -3932015, 131072, 6, -3997551, 131072, 6, -4063088, 131072, 6, -4128624, 131072, 6, -4194161, 131072, 6, -4259697, 131072, 6, -4325234, 131072, 6, -4390771, 131072, 6, -4456308, 131072, 6, -4521845, 131072, 6, -4587381, 131072, 6, -4652918, 131072, 6, -4718455, 131072, 6, -4783992, 131072, 6, -4849529, 131072, 6, -4849530, 131072, 6, -4915067, 131072, 6, -4980603, 131072, 6, -5046140, 131072, 6, -5111676, 131072, 6, -5177213, 131072, 6, -5242749, 131072, 6, -5308285, 131072, 6, -5373821, 131072, 6, -5439357, 131072, 6, -5504894, 131072, 6, -5570431, 131072, 6, -5570432, 131072, 6, -5635969, 131072, 6, -5635970, 131072, 6, -5701507, 131072, 6, -5767043, 131072, 6, -5832579, 131072, 6, -5898115, 131072, 6, -5963651, 131072, 6, -6029186, 131072, 6, -6029185, 131072, 6, -6160259, 131072, 6, -9305955, 131072, 6, -9305956, 131072, 6, -9240421, 131072, 6, -9240422, 131072, 6, -9174887, 131072, 6, -9174888, 131072, 6, -9109353, 131072, 6, -9109354, 131072, 6, -9043819, 131072, 6, -9043820, 131072, 6, -9043821, 131072, 6, -8978286, 131072, 6, -8978287, 131072, 6, -8912752, 131072, 6, -8912753, 131072, 6, -8847218, 131072, 6, -8847219, 131072, 6, -8847220, 131072, 6, -8781685, 131072, 6, -8781686, 131072, 6, -8716151, 131072, 6, -8716152, 131072, 6, -8650617, 131072, 6, -8650618, 131072, 6, -8585083, 131072, 6, -8585084, 131072, 6, -8585085, 131072, 6, -8519550, 131072, 6, -8519551, 131072, 6, -8454016, 131072, 6, -8454017, 131072, 6, -8388482, 131072, 6, -8388483, 131072, 6, -8322948, 131072, 6, -8322949, 131072, 6, -8322947, 131072, 6, -8257410, 131072, 6, -8257409, 131072, 6, -8257408, 131072, 6, -8257407, 131072, 6, -8257406, 131072, 6, -8191869, 131072, 6, -8191868, 131072, 6, -8191867, 131072, 6, -8191866, 131072, 6, -8126329, 131072, 6, -8126328, 131072, 6, -8126327, 131072, 6, -8126326, 131072, 6, -8126325, 131072, 6, -8060788, 131072, 6, -8060787, 131072, 6, -8060786, 131072, 6, -8060785, 131072, 6, -8060784, 131072, 6, -7995247, 131072, 6, -7995246, 131072, 6, -7995245, 131072, 6, -7995244, 131072, 6, -7929707, 131072, 6, -7929706, 131072, 6, -7929705, 131072, 6, -7929704, 131072, 6, -7929703, 131072, 6, -7864166, 131072, 6, -7864165, 131072, 6, -7864164, 131072, 6, -7929699, 131072, 6, -7995234, 131072, 6, -8060769, 131072, 6, -8126304, 131072, 6, -8191839, 131072, 6, -8257374, 131072, 6, -8322909, 131072, 6, -8388444, 131072, 6, -8453979, 131072, 6, -8519514, 131072, 6, -8585049, 131072, 6, -8650584, 131072, 6, -8716119, 131072, 6, -8781654, 131072, 6, -8847189, 131072, 6, -8912724, 131072, 6, -8978259, 131072, 6, -9043794, 131072, 6, -8978257, 131072, 6, -8912720, 131072, 6, -8847184, 131072, 6, -8781647, 131072, 6, -8716110, 131072, 6, -8650573, 131072, 6, -8585037, 131072, 6, -8519500, 131072, 6, -8453963, 131072, 6, -8388426, 131072, 6, -8322890, 131072, 6, -8257353, 131072, 6, -8191816, 131072, 6, -8126279, 131072, 6, -8060743, 131072, 6, -7995206, 131072, 6, -7929669, 131072, 6, -7864132, 131072, 6, -7798596, 131072, 6, -7733059, 131072, 6, -7667522, 131072, 6, -7733057, 131072, 6, -7798593, 131072, 6, -7864128, 131072, 6, -7929663, 131072, 6, -7995198, 131072, 6, -8060734, 131072, 6, -8126269, 131072, 6, -8191804, 131072, 6, -8257340, 131072, 6, -8322875, 131072, 6, -8388410, 131072, 6, -8453945, 131072, 6, -8519481, 131072, 6, -8585016, 131072, 6, -8650551, 131072, 6, -8716086, 131072, 6, -8781622, 131072, 6, -8847157, 131072, 6, -8912692, 131072, 6, -8847155, 131072, 6, -8781619, 131072, 6, -8716082, 131072, 6, -8650546, 131072, 6, -8585009, 131072, 6, -8519473, 131072, 6, -8453936, 131072, 6, -8388400, 131072, 6, -8322863, 131072, 6, -8257326, 131072, 6, -8191790, 131072, 6, -8126253, 131072, 6, -8060717, 131072, 6, -7995180, 131072, 6, -7929644, 131072, 6, -7864107, 131072, 6, -7798571, 131072, 6, -7733034, 131072, 6, -7667498, 131072, 6, -7733033, 131072, 6, -7798568, 131072, 6, -7864104, 131072, 6, -7929639, 131072, 6, -7995174, 131072, 6, -8060709, 131072, 6, -8126245, 131072, 6, -8191780, 131072, 6, -8257315, 131072, 6, -8322850, 131072, 6, -8388385, 131072, 6, -8453921, 131072, 6, -8519456, 131072, 6, -8584991, 131072, 6, -8650526, 131072, 6, -8584990, 131072, 6, -8519453, 131072, 6, -8453917, 131072, 6, -8388380, 131072, 6, -8322844, 131072, 6, -8257307, 131072, 6, -8191771, 131072, 6, -8126234, 131072, 6, -8060698, 131072, 6, -7995161, 131072, 6, -7929625, 131072, 6, -7864088, 131072, 6, -7798552, 131072, 6, -7733016, 131072, 6, -7667479, 131072, 6, -7601943, 131072, 6, -7536406, 131072, 6, -7470870, 131072, 6, -7405333, 131072, 6, -7339797, 131072, 6, -7274260, 131072, 6, -7208724, 131072, 6, -7143187, 131072, 6, -7077651, 131072, 6, -7012114, 131072, 6, -6946578, 131072, 6, -7012113, 131072, 6, -7012112, 131072, 6, -7077647, 131072, 6, -7077646, 131072, 6, -7143181, 131072, 6, -7208716, 131072, 6, -7208715, 131072, 6, -7274250, 131072, 6, -7274249, 131072, 6, -7339784, 131072, 6, -7405319, 131072, 6, -7405318, 131072, 6, -7470853, 131072, 6, -7470852, 131072, 6, -7536387, 131072, 6, -7601922, 131072, 6, -7601921, 131072, 6, -7667456, 131072, 6, -7667455, 131072, 6, -7732990, 131072, 6, -7798525, 131072, 6, -7798524, 131072, 6, -7864059, 131072, 6, -7864058, 131072, 6, -7929593, 131072, 6, -7995128, 131072, 6, -7995127, 131072, 6, -8060662, 131072, 6, -8060661, 131072, 6, -8126196, 131072, 6, -8191731, 131072, 6, -8191730, 131072, 6, -8257265, 131072, 6, -8322800, 131072, 6, -8322799, 131072, 6, -8388334, 131072, 6, -8388333, 131072, 6, -8453868, 131072, 6, -8519403, 131072, 6, -8519402, 131072, 6, -8584937, 131072, 6, -8584936, 131072, 6, -8650471, 131072, 6, -8716006, 131072, 6, -8716005, 131072, 6, -8781540, 131072, 6, -8781539, 131072, 6, -8847074, 131072, 6, -8912609, 131072, 6, -8912608, 131072, 6, -8978143, 131072, 6, -8978142, 131072, 6, -9043677, 131072, 6, -9109212, 131072, 6, -9109211, 131072, 6, -9174746, 131072, 6, -9174745, 131072, 6, -9240280, 131072, 6, -9174744, 131072, 6, -9109208, 131072, 6, -9043671, 131072, 6, -8978135, 131072, 6, -8912599, 131072, 6, -8847063, 131072, 6, -8781527, 131072, 6, -8715990, 131072, 6, -8650454, 131072, 6, -8584918, 131072, 6, -8519382, 131072, 6, -8453845, 131072, 6, -8388309, 131072, 6, -8322773, 131072, 6, -8257237, 131072, 6, -8191701, 131072, 6, -8126164, 131072, 6, -8060628, 131072, 6, -7995092, 131072, 6, -7929556, 131072, 6, -7864020, 131072, 6, -7798483, 131072, 6, -7732947, 131072, 6, -7667411, 131072, 6, -7601875, 131072, 6, -7536339, 131072, 6, -7470802, 131072, 6, -7405266, 131072, 6, -7339730, 131072, 6, -7274194, 131072, 6, -7208657, 131072, 6, -7143121, 131072, 6, -7077585, 131072, 6, -7012049, 131072, 6, -6946513, 131072, 6, -6880976, 131072, 6, -6815440, 131072, 6, -6749904, 131072, 6, -6684368, 131072, 6, -6618832, 131072, 6, -6553295, 131072, 6, -6487759, 131072, 6, -6422223, 131072, 6, -6356687, 131072, 6, -6291150, 131072, 6, -6225614, 131072, 6, -6160078, 131072, 6, -6094542, 131072, 6, -6029006, 131072, 6, -5963469, 131072, 6, -5897933, 131072, 6, -5832397, 131072, 6, -5897934, 131072, 6, -5963471, 131072, 6, -6029008, 131072, 6, -6094545, 131072, 6, -6160082, 131072, 6, -6225619, 131072, 6, -6291155, 131072, 6, -6356692, 131072, 6, -6422229, 131072, 6, -6487766, 131072, 6, -6553303, 131072, 6, -6618840, 131072, 6, -6684377, 131072, 6, -6749914, 131072, 6, -6815451, 131072, 6, -6880988, 131072, 6, -6946525, 131072, 6, -7012062, 131072, 6, -7077598, 131072, 6, -7143135, 131072, 6, -7208672, 131072, 6, -7274209, 131072, 6, -7339746, 131072, 6, -7405283, 131072, 6, -7470820, 131072, 6, -7536357, 131072, 6, -7601894, 131072, 6, -7667431, 131072, 6, -7732968, 131072, 6, -7798505, 131072, 6, -7864041, 131072, 6, -7929578, 131072, 6, -7995115, 131072, 6, -8060652, 131072, 6, -8126189, 131072, 6, -8191726, 131072, 6, -8257263, 131072, 6, -8388337, 131072, 6, -8453874, 131072, 6, -8519411, 131072, 6, -8584948, 131072, 6, -8650484, 131072, 6, -8716021, 131072, 6, -8781558, 131072, 6, -8847095, 131072, 6, -8912632, 131072, 6, -8978169, 131072, 6, -9043706, 131072, 6, -9109243, 131072, 6, -9174780, 131072, 6, -9240317, 131072, 6, -9305854, 131072, 6, -9371391, 131072, 6, -9436927, 131072, 6, -9502464, 131072, 6, -9568001, 131072, 6, -9633538, 131072, 6, -9699075, 131072, 6, -9764612, 131072, 6, -9830149, 131072, 6, -9830150, 131072, 6, -9764615, 131072, 6, -9764616, 131072, 6, -9764617, 131072, 6, -9699082, 131072, 6, -9699083, 131072, 6, -9699084, 131072, 6, -9633549, 131072, 6, -9633550, 131072, 6, -9633551, 131072, 6, -9568016, 131072, 6, -9568017, 131072, 6, -9568018, 131072, 6, -9502483, 131072, 6, -9502484, 131072, 6, -9502485, 131072, 6, -9436950, 131072, 6, -9436951, 131072, 6, -9436952, 131072, 6, -9371417, 131072, 6, -9371418, 131072, 6, -9371419, 131072, 6, -9305884, 131072, 6, -9305885, 131072, 6, -9305886, 131072, 6, -9240351, 131072, 6, -9240352, 131072, 6, -9240353, 131072, 6, -9174818, 131072, 6, -9174819, 131072, 6, -9174820, 131072, 6, -9109285, 131072, 6, -9109286, 131072, 6, -9109287, 131072, 6, -9043752, 131072, 6, -9043753, 131072, 6, -9043754, 131072, 6, -8978219, 131072, 6, -8978220, 131072, 6, -8978221, 131072, 6, -8912686, 131072, 6, -8912687, 131072, 6, -9174834, 131072, 6, -9240371, 131072, 6, -9305908, 131072, 6, -9371445, 131072, 6, -9371446, 131072, 6, -9436983, 131072, 6, -9502520, 131072, 6, -9568057, 131072, 6, -9633594, 131072, 6, -9699131, 131072, 6, -9764668, 131072, 6, -9830205, 131072, 6, -9830206, 131072, 6, -9895743, 131072, 6, -9961280, 131072, 6, -10026817, 131072, 6, -10092354, 131072, 6, -10157891, 131072, 6, -10223428, 131072, 6, -10288965, 131072, 6, -10288966, 131072, 6, -10354503, 131072, 6, -10420040, 131072, 6, -10485577, 131072, 6, -10420042, 131072, 6, -10354506, 131072, 6, -10288971, 131072, 6, -10223436, 131072, 6, -10157900, 131072, 6, -10092365, 131072, 6, -10026830, 131072, 6, -9961294, 131072, 6, -9895759, 131072, 6, -9830224, 131072, 6, -9764689, 131072, 6, -9699153, 131072, 6, -9633618, 131072, 6, -9568083, 131072, 6, -9502547, 131072, 6, -9437012, 131072, 6, -9371477, 131072, 6, -9305941, 131072, 6, -9240406, 131072, 6, -9174871, 131072, 6, -9109335, 131072, 6, -9043800, 131072, 6, -8978265, 131072, 6, -8912729, 131072, 6, -8847194, 131072, 6, -8781659, 131072, 6, -8716124, 131072, 6, -8650588, 131072, 6, -8585053, 131072, 6, -8519518, 131072, 6, -8453982, 131072, 6, -8388447, 131072, 6, -8912745, 131072, 6, -8912744, 131072, 6, -8912743, 131072, 6, -8847206, 131072, 6, -8847205, 131072, 6, -8847204, 131072, 6, -8847203, 131072, 6, -8781666, 131072, 6, -8781665, 131072, 6, -8781664, 131072, 6, -8781663, 131072, 6, -8716126, 131072, 6, -8716125, 131072, 6, -9109343, 131072, 6, -9174880, 131072, 6, -9174881, 131072, 6, -9240418, 131072, 6, -2293733, 327680, 0, -2228197, 327680, 0, -2162661, 327680, 0, -2097125, 327680, 0, -2031589, 327680, 0, -2752477, 327680, 0, -2686941, 327680, 0, -2752480, 327680, 0, -3342300, 327680, 0, -3473372, 327680, 0, -3407836, 327680, 0, -3342303, 327680, 0, -3407839, 327680, 0, -3473375, 327680, 0, -3473369, 327680, 0, -3604444, 327680, 0, -3604446, 327680, 0, -1572825, 327680, 0, -1769433, 327680, 0, -1966056, 327680, 0, -2359272, 327680, 0, -2359271, 327680, 0, -2359270, 327680, 0, -2359269, 327680, 0, -2293736, 327680, 0, -2293735, 327680, 0, -2293734, 327680, 0, -2293732, 327680, 0, -2228200, 327680, 0, -2228199, 327680, 0, -2228198, 327680, 0, -1966060, 327680, 0, -2031596, 327680, 0, -2097132, 327680, 0, -2162668, 327680, 0, -2097131, 327680, 0, -2162667, 327680, 0, -2162666, 327680, 0, -2228202, 327680, 0, -2228203, 327680, 0, -2293738, 327680, 0, -2293739, 327680, 0, -2359275, 327680, 0, -2228204, 327680, 0, -2293740, 327680, 0, -2359276, 327680, 0, -2097134, 524288, 1342177283, -2359260, 262144, 0, -2293724, 262144, 0, -2359259, 262144, 0, -2293723, 262144, 0, -851898, 131072, 6, -786362, 131072, 6, -1245123, 327680, 0, -917440, 327680, 0, -720831, 327680, 0, -720830, 327680, 0, -720829, 327680, 0, -720828, 327680, 0, -720827, 327680, 0)
+
+[node name="Glich" type="AnimationPlayer" parent="."]
+process_mode = 3
+libraries = {
+"": SubResource("AnimationLibrary_4ytc5")
+}
+
+[node name="Main" type="CanvasLayer" parent="."]
+
+[node name="Gltch_ENable" type="ColorRect" parent="Main"]
+z_as_relative = false
+anchors_preset = -1
+anchor_left = -3.737
+anchor_top = -7.178
+anchor_right = 4.487
+anchor_bottom = 1.833
+offset_left = 1.83997
+offset_top = 0.0400391
+offset_right = 2.16003
+offset_bottom = 0.0599976
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.984314, 0.705882, 0.756863, 0.0941176)
+
+[node name="Horror_Lighting" type="DirectionalLight2D" parent="."]
+blend_mode = 1
+shadow_enabled = true
+shadow_filter = 2
+
+[node name="Keys" type="Node2D" parent="."]
+
+[node name="Gltch_Key" parent="Keys" instance=ExtResource("4_fumho")]
+position = Vector2(-457, -298)
+
+[node name="Gltch_Key2" parent="Keys" instance=ExtResource("4_fumho")]
+position = Vector2(-289, -105)
+
+[node name="Gltch_Key3" parent="Keys" instance=ExtResource("4_fumho")]
+position = Vector2(-99, -46)
+
+[node name="Gltch_Key4" parent="Keys" instance=ExtResource("4_fumho")]
+position = Vector2(-9, -15)
+
+[node name="Gltch_Key5" parent="Keys" instance=ExtResource("4_fumho")]
+position = Vector2(-132, 50)
+
+[node name="Gltch_Key6" parent="Keys" instance=ExtResource("4_fumho")]
+position = Vector2(239, -37)
+
+[node name="Gltch_Key7" parent="Keys" instance=ExtResource("4_fumho")]
+position = Vector2(511, -106)
+
+[node name="Gltch_Key8" parent="Keys" instance=ExtResource("4_fumho")]
+position = Vector2(942, -227)
+
+[node name="Gltch_Key9" parent="Keys" instance=ExtResource("4_fumho")]
+position = Vector2(911, -561)
+
+[node name="Gltch_Key10" parent="Keys" instance=ExtResource("4_fumho")]
+position = Vector2(449, -582)
+
+[node name="Gltch_Key11" parent="Keys" instance=ExtResource("4_fumho")]
+position = Vector2(504, -677)
+
+[node name="Gltch_Key12" parent="Keys" instance=ExtResource("4_fumho")]
+position = Vector2(660, -712)
+
+[node name="Gltch_Key13" parent="Keys" instance=ExtResource("4_fumho")]
+position = Vector2(577, -770)
+
+[node name="Gltch_Key14" parent="Keys" instance=ExtResource("4_fumho")]
+position = Vector2(601, -826)
+
+[node name="Gltch_Key15" parent="Keys" instance=ExtResource("4_fumho")]
+position = Vector2(225, -204)
+
+[node name="Death_area" type="Node2D" parent="."]
+
+[node name="Hazard_Area" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area"]
+position = Vector2(609.5, 174)
+shape = SubResource("RectangleShape2D_y8t4f")
+debug_color = Color(1, 0, 0.0941176, 0.419608)
+
+[node name="Hazard_Area2" parent="Death_area" instance=ExtResource("5_abr1v")]
+position = Vector2(609.5, 177.5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area2"]
+position = Vector2(-568, -99.5)
+shape = SubResource("RectangleShape2D_uyd3j")
+debug_color = Color(1, 0, 0.101961, 0.419608)
+
+[node name="Hazard_Area3" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area3"]
+position = Vector2(-0.5, 157)
+shape = SubResource("RectangleShape2D_xg3we")
+debug_color = Color(1, 0, 0.105882, 0.419608)
+
+[node name="Hazard_Area4" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area4"]
+position = Vector2(-162, 175)
+shape = SubResource("RectangleShape2D_3557j")
+debug_color = Color(0.996078, 0, 0.219608, 0.419608)
+
+[node name="Hazard_Area5" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area5"]
+position = Vector2(-522, 166)
+shape = SubResource("RectangleShape2D_bdqwx")
+debug_color = Color(0.996078, 0, 0.184314, 0.419608)
+
+[node name="Hazard_Area6" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area6"]
+position = Vector2(-678, -117.5)
+shape = SubResource("RectangleShape2D_ccn0b")
+debug_color = Color(1, 0.0117647, 0.0235294, 0.419608)
+
+[node name="Hazard_Area7" parent="Death_area" instance=ExtResource("5_abr1v")]
+script = null
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area7"]
+position = Vector2(-638, -390.5)
+shape = SubResource("RectangleShape2D_6seqx")
+debug_color = Color(0.945098, 0.231373, 0, 0.419608)
+
+[node name="Hazard_Area8" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area8"]
+position = Vector2(-540.5, -409)
+shape = SubResource("RectangleShape2D_e7n6f")
+debug_color = Color(0.898039, 0.313726, 0, 0.419608)
+
+[node name="Hazard_Area9" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area9"]
+position = Vector2(-440.25, -425)
+shape = SubResource("RectangleShape2D_wumc2")
+debug_color = Color(0.988235, 0, 0.32549, 0.419608)
+
+[node name="Hazard_Area10" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area10"]
+position = Vector2(-369, -445)
+shape = SubResource("RectangleShape2D_lvm4y")
+debug_color = Color(0.988235, 0, 0.313726, 0.419608)
+
+[node name="Hazard_Area11" parent="Death_area" instance=ExtResource("5_abr1v")]
+position = Vector2(41.5, 78)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area11"]
+position = Vector2(1365.5, -553.75)
+shape = SubResource("RectangleShape2D_6oxo0")
+debug_color = Color(0.882353, 0, 0.819608, 0.419608)
+
+[node name="Hazard_Area12" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area12"]
+position = Vector2(-1149, -478.5)
+shape = SubResource("RectangleShape2D_kr6la")
+debug_color = Color(0.827451, 0, 0.945098, 0.419608)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Death_area/Hazard_Area12"]
+position = Vector2(-1050, -478)
+shape = SubResource("RectangleShape2D_kr6la")
+debug_color = Color(0.984314, 0, 0.34902, 0.419608)
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Death_area/Hazard_Area12"]
+position = Vector2(-948, -478)
+shape = SubResource("RectangleShape2D_kr6la")
+debug_color = Color(0.878431, 0, 0.827451, 0.419608)
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Death_area/Hazard_Area12"]
+position = Vector2(-884, -1123)
+shape = SubResource("RectangleShape2D_kr6la")
+debug_color = Color(0.992157, 0, 0.231373, 0.419608)
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="Death_area/Hazard_Area12"]
+position = Vector2(-784, -1182)
+shape = SubResource("RectangleShape2D_kr6la")
+debug_color = Color(0.984314, 0, 0.333333, 0.419608)
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="Death_area/Hazard_Area12"]
+position = Vector2(-685, -1201)
+shape = SubResource("RectangleShape2D_kr6la")
+debug_color = Color(0.984314, 0, 0.329412, 0.419608)
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="Death_area/Hazard_Area12"]
+position = Vector2(-599, -1226)
+shape = SubResource("RectangleShape2D_kr6la")
+debug_color = Color(0.980392, 0, 0.384314, 0.419608)
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="Death_area/Hazard_Area12"]
+position = Vector2(-524, -1227)
+shape = SubResource("RectangleShape2D_kr6la")
+debug_color = Color(0.980392, 0, 0.372549, 0.419608)
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="Death_area/Hazard_Area12"]
+position = Vector2(-420, -1242)
+shape = SubResource("RectangleShape2D_kr6la")
+debug_color = Color(0.988235, 0, 0.313726, 0.419608)
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="Death_area/Hazard_Area12"]
+position = Vector2(-342, -1251)
+shape = SubResource("RectangleShape2D_kr6la")
+debug_color = Color(0.980392, 0, 0.384314, 0.419608)
+
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="Death_area/Hazard_Area12"]
+position = Vector2(-245, -1271)
+shape = SubResource("RectangleShape2D_kr6la")
+debug_color = Color(0.972549, 0, 0.427451, 0.419608)
+
+[node name="CollisionShape2D12" type="CollisionShape2D" parent="Death_area/Hazard_Area12"]
+position = Vector2(-160, -1273)
+shape = SubResource("RectangleShape2D_kr6la")
+debug_color = Color(0.988235, 0, 0.294118, 0.419608)
+
+[node name="CollisionShape2D13" type="CollisionShape2D" parent="Death_area/Hazard_Area12"]
+position = Vector2(-78, -1332)
+shape = SubResource("RectangleShape2D_kr6la")
+debug_color = Color(0.709804, 0, 0.831373, 0.419608)
+
+[node name="CollisionShape2D14" type="CollisionShape2D" parent="Death_area/Hazard_Area12"]
+position = Vector2(5, -1409)
+shape = SubResource("RectangleShape2D_kr6la")
+debug_color = Color(0, 0.592157, 0.752941, 0.419608)
+
+[node name="CollisionShape2D15" type="CollisionShape2D" parent="Death_area/Hazard_Area12"]
+position = Vector2(92, -1480)
+shape = SubResource("RectangleShape2D_kr6la")
+debug_color = Color(0, 0.631373, 0.454902, 0.419608)
+
+[node name="CollisionShape2D16" type="CollisionShape2D" parent="Death_area/Hazard_Area12"]
+position = Vector2(183, -1574)
+shape = SubResource("RectangleShape2D_kr6la")
+debug_color = Color(0.996078, 0, 0.160784, 0.419608)
+
+[node name="CollisionShape2D17" type="CollisionShape2D" parent="Death_area/Hazard_Area12"]
+position = Vector2(280, -1662)
+shape = SubResource("RectangleShape2D_kr6la")
+debug_color = Color(0.796078, 0.231373, 0, 0.419608)
+
+[node name="CollisionShape2D18" type="CollisionShape2D" parent="Death_area/Hazard_Area12"]
+position = Vector2(362, -1731)
+shape = SubResource("RectangleShape2D_kr6la")
+debug_color = Color(0.984314, 0, 0.329412, 0.419608)
+
+[node name="Hazard_Area13" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area13"]
+position = Vector2(199, -1256)
+shape = SubResource("RectangleShape2D_k213y")
+debug_color = Color(0.87451, 0, 0.835294, 0.419608)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Death_area/Hazard_Area13"]
+position = Vector2(169, 311)
+shape = SubResource("RectangleShape2D_k213y")
+debug_color = Color(0.886275, 0, 0.807843, 0.419608)
+
+[node name="Hazard_Area14" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area14"]
+position = Vector2(1197.5, 158)
+shape = SubResource("RectangleShape2D_3kgd6")
+debug_color = Color(0.984314, 0, 0.329412, 0.419608)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Death_area/Hazard_Area14"]
+position = Vector2(1215, 140)
+shape = SubResource("RectangleShape2D_3kgd6")
+debug_color = Color(0.984314, 0, 0.341176, 0.419608)
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Death_area/Hazard_Area14"]
+position = Vector2(1232, 104)
+shape = SubResource("RectangleShape2D_3kgd6")
+debug_color = Color(0.992157, 0, 0.254902, 0.419608)
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Death_area/Hazard_Area14"]
+position = Vector2(1253, 86)
+shape = SubResource("RectangleShape2D_3kgd6")
+debug_color = Color(0.996078, 0, 0.180392, 0.419608)
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="Death_area/Hazard_Area14"]
+position = Vector2(1269, 68)
+shape = SubResource("RectangleShape2D_3kgd6")
+debug_color = Color(0.996078, 0, 0.152941, 0.419608)
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="Death_area/Hazard_Area14"]
+position = Vector2(1287, 50)
+shape = SubResource("RectangleShape2D_3kgd6")
+debug_color = Color(0.988235, 0, 0.294118, 0.419608)
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="Death_area/Hazard_Area14"]
+position = Vector2(1305, 32)
+shape = SubResource("RectangleShape2D_3kgd6")
+debug_color = Color(0.988235, 0, 0.321569, 0.419608)
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="Death_area/Hazard_Area14"]
+position = Vector2(1323, -4)
+shape = SubResource("RectangleShape2D_3kgd6")
+debug_color = Color(0.996078, 0, 0.207843, 0.419608)
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="Death_area/Hazard_Area14"]
+position = Vector2(1342, -22)
+shape = SubResource("RectangleShape2D_3kgd6")
+debug_color = Color(0.984314, 0, 0.34902, 0.419608)
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="Death_area/Hazard_Area14"]
+position = Vector2(1360, -40)
+shape = SubResource("RectangleShape2D_3kgd6")
+debug_color = Color(1, 0, 0.105882, 0.419608)
+
+[node name="Hazard_Area15" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area15"]
+position = Vector2(1346.5, -63)
+shape = SubResource("RectangleShape2D_uu5fp")
+debug_color = Color(0.791891, 0, 0.34871, 0.419608)
+
+[node name="Hazard_Area16" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area16"]
+position = Vector2(1328.5, -90)
+shape = SubResource("RectangleShape2D_knyt3")
+debug_color = Color(1, 0, 0.141176, 0.419608)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Death_area/Hazard_Area16"]
+position = Vector2(1311, -126)
+shape = SubResource("RectangleShape2D_knyt3")
+debug_color = Color(1, 0, 0.141176, 0.419608)
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Death_area/Hazard_Area16"]
+position = Vector2(1292, -161)
+shape = SubResource("RectangleShape2D_knyt3")
+debug_color = Color(1, 0, 0.141176, 0.419608)
+
+[node name="Hazard_Area17" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area17"]
+position = Vector2(1040.5, -135)
+shape = SubResource("RectangleShape2D_748c8")
+debug_color = Color(0.980392, 0, 0.380392, 0.419608)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Death_area/Hazard_Area17"]
+position = Vector2(1041, -171)
+shape = SubResource("RectangleShape2D_748c8")
+debug_color = Color(0.980392, 0, 0.380392, 0.419608)
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Death_area/Hazard_Area17"]
+position = Vector2(1040.75, -261)
+shape = SubResource("RectangleShape2D_748c8")
+debug_color = Color(0.980392, 0, 0.380392, 0.419608)
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Death_area/Hazard_Area17"]
+position = Vector2(921, -315)
+shape = SubResource("RectangleShape2D_748c8")
+debug_color = Color(0.980392, 0, 0.380392, 0.419608)
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="Death_area/Hazard_Area17"]
+position = Vector2(921, -369)
+shape = SubResource("RectangleShape2D_748c8")
+debug_color = Color(0.980392, 0, 0.380392, 0.419608)
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="Death_area/Hazard_Area17"]
+position = Vector2(1041, -351)
+shape = SubResource("RectangleShape2D_748c8")
+debug_color = Color(0.980392, 0, 0.380392, 0.419608)
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="Death_area/Hazard_Area17"]
+position = Vector2(1040, -406)
+shape = SubResource("RectangleShape2D_748c8")
+debug_color = Color(0.980392, 0, 0.380392, 0.419608)
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="Death_area/Hazard_Area17"]
+position = Vector2(327, -567)
+shape = SubResource("RectangleShape2D_748c8")
+debug_color = Color(0.980392, 0, 0.380392, 0.419608)
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="Death_area/Hazard_Area17"]
+position = Vector2(681, -747)
+shape = SubResource("RectangleShape2D_748c8")
+debug_color = Color(0.980392, 0, 0.380392, 0.419608)
+
+[node name="Hazard_Area18" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area18"]
+position = Vector2(511, -1003.5)
+shape = SubResource("RectangleShape2D_2oicj")
+debug_color = Color(0.996078, 0, 0.211765, 0.419608)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Death_area/Hazard_Area18"]
+position = Vector2(760, -1004)
+shape = SubResource("RectangleShape2D_2oicj")
+debug_color = Color(0.996078, 0, 0.211765, 0.419608)
+
+[node name="Hazard_Area19" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area19"]
+position = Vector2(945, -543)
+shape = SubResource("RectangleShape2D_qyedv")
+debug_color = Color(0.996078, 0, 0.215686, 0.419608)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Death_area/Hazard_Area19"]
+position = Vector2(982, -543)
+shape = SubResource("RectangleShape2D_qyedv")
+debug_color = Color(0.996078, 0, 0.215686, 0.419608)
+
+[node name="Hazard_Area20" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area20"]
+position = Vector2(1274, -189)
+shape = SubResource("RectangleShape2D_x7lt2")
+debug_color = Color(0.988235, 0, 0.294118, 0.419608)
+
+[node name="Hazard_Area21" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area21"]
+position = Vector2(1238, -260)
+shape = SubResource("RectangleShape2D_inngo")
+debug_color = Color(0.984314, 0, 0.356863, 0.419608)
+
+[node name="Hazard_Area22" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area22"]
+position = Vector2(1220.5, -297)
+shape = SubResource("RectangleShape2D_0l5da")
+debug_color = Color(0.992157, 0, 0.239216, 0.419608)
+
+[node name="Hazard_Area23" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area23"]
+position = Vector2(1202.5, -324)
+shape = SubResource("RectangleShape2D_wtcvg")
+debug_color = Color(1, 0.00784314, 0.0392157, 0.419608)
+
+[node name="Hazard_Area24" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area24"]
+position = Vector2(1184, -351)
+shape = SubResource("RectangleShape2D_kcu3u")
+debug_color = Color(0.937255, 0, 0.619608, 0.419608)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Death_area/Hazard_Area24"]
+position = Vector2(1113, -477)
+shape = SubResource("RectangleShape2D_kcu3u")
+debug_color = Color(0.937255, 0, 0.619608, 0.419608)
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Death_area/Hazard_Area24"]
+position = Vector2(969, -730)
+shape = SubResource("RectangleShape2D_kcu3u")
+debug_color = Color(0.937255, 0, 0.619608, 0.419608)
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Death_area/Hazard_Area24"]
+position = Vector2(896, -856)
+shape = SubResource("RectangleShape2D_kcu3u")
+debug_color = Color(0.937255, 0, 0.619608, 0.419608)
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="Death_area/Hazard_Area24"]
+position = Vector2(842, -946)
+shape = SubResource("RectangleShape2D_kcu3u")
+debug_color = Color(0.937255, 0, 0.619608, 0.419608)
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="Death_area/Hazard_Area24"]
+position = Vector2(824, -981)
+shape = SubResource("RectangleShape2D_kcu3u")
+debug_color = Color(0.937255, 0, 0.619608, 0.419608)
+
+[node name="Hazard_Area25" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area25"]
+position = Vector2(1166, -378)
+shape = SubResource("RectangleShape2D_cgeis")
+debug_color = Color(0.988235, 0, 0.294118, 0.419608)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Death_area/Hazard_Area25"]
+position = Vector2(1148, -415)
+shape = SubResource("RectangleShape2D_cgeis")
+debug_color = Color(0.988235, 0, 0.294118, 0.419608)
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Death_area/Hazard_Area25"]
+position = Vector2(1130, -449)
+shape = SubResource("RectangleShape2D_cgeis")
+debug_color = Color(0.988235, 0, 0.294118, 0.419608)
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Death_area/Hazard_Area25"]
+position = Vector2(1094, -505)
+shape = SubResource("RectangleShape2D_cgeis")
+debug_color = Color(0.988235, 0, 0.294118, 0.419608)
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="Death_area/Hazard_Area25"]
+position = Vector2(1076, -540)
+shape = SubResource("RectangleShape2D_cgeis")
+debug_color = Color(0.988235, 0, 0.294118, 0.419608)
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="Death_area/Hazard_Area25"]
+position = Vector2(1022, -630)
+shape = SubResource("RectangleShape2D_cgeis")
+debug_color = Color(0.988235, 0, 0.294118, 0.419608)
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="Death_area/Hazard_Area25"]
+position = Vector2(1004, -665)
+shape = SubResource("RectangleShape2D_cgeis")
+debug_color = Color(0.988235, 0, 0.294118, 0.419608)
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="Death_area/Hazard_Area25"]
+position = Vector2(987, -701)
+shape = SubResource("RectangleShape2D_cgeis")
+debug_color = Color(0.988235, 0, 0.294118, 0.419608)
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="Death_area/Hazard_Area25"]
+position = Vector2(951, -756)
+shape = SubResource("RectangleShape2D_cgeis")
+debug_color = Color(0.988235, 0, 0.294118, 0.419608)
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="Death_area/Hazard_Area25"]
+position = Vector2(933, -793)
+shape = SubResource("RectangleShape2D_cgeis")
+debug_color = Color(0.988235, 0, 0.294118, 0.419608)
+
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="Death_area/Hazard_Area25"]
+position = Vector2(915, -827)
+shape = SubResource("RectangleShape2D_cgeis")
+debug_color = Color(0.988235, 0, 0.294118, 0.419608)
+
+[node name="CollisionShape2D12" type="CollisionShape2D" parent="Death_area/Hazard_Area25"]
+position = Vector2(878, -881)
+shape = SubResource("RectangleShape2D_cgeis")
+debug_color = Color(0.988235, 0, 0.294118, 0.419608)
+
+[node name="CollisionShape2D13" type="CollisionShape2D" parent="Death_area/Hazard_Area25"]
+position = Vector2(860, -918)
+shape = SubResource("RectangleShape2D_cgeis")
+debug_color = Color(0.988235, 0, 0.294118, 0.419608)
+
+[node name="Hazard_Area26" parent="Death_area" instance=ExtResource("5_abr1v")]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Death_area/Hazard_Area26"]
+position = Vector2(1058.5, -584.5)
+shape = SubResource("RectangleShape2D_78h26")
+debug_color = Color(0.988235, 0, 0.298039, 0.419608)
+
+[node name="Glitch_Box" parent="." instance=ExtResource("6_wn2wk")]
+position = Vector2(603, -855)
+
+[node name="HUD_GLITCH" parent="." instance=ExtResource("7_68moj")]
+offset_left = -4.0
+offset_top = 5.0
+offset_right = -4.0
+offset_bottom = 5.0
+
+[connection signal="timeout" from="Player_GLitch/RandomTimer" to="." method="_on_random_timer_timeout"]
+[connection signal="glitch_key_Count" from="Glitch_Box" to="HUD_GLITCH" method="_on_glitch_box_glitch_key_count"]

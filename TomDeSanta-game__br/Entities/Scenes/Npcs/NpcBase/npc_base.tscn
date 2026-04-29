@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://dlabqmjvwx40q"]
+
+[ext_resource type="Script" uid="uid://dkge2b6oi2ir" path="res://Entities/Scripts/Npcs/NpcBase/npc_base.gd" id="1_g20ne"]
+
+[sub_resource type="BlackboardPlan" id="BlackboardPlan_k6nkl"]
+
+[node name="NpcBase" type="CharacterBody2D"]
+script = ExtResource("1_g20ne")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="."]
+
+[node name="BTPlayer" type="BTPlayer" parent="."]
+blackboard_plan = SubResource("BlackboardPlan_k6nkl")
